@@ -30,18 +30,16 @@
         <p class="section-subtitle" id="reel-subtitle"></p>
       </div>
 
-      <div class="tab-bar" role="tablist" id="reel-part-tabs"></div>
-
       <div class="theater-card">
         <div class="theater-topbar">
           <div>
-            <h3 class="theater-title" id="reel-part-title"></h3>
+            <h3 class="theater-title" id="reel-range-title"></h3>
             <p class="theater-desc">Unfiltered consecutive held-out test episodes with burned-in episode indices.</p>
           </div>
           <div class="theater-meta" id="reel-meta"></div>
         </div>
         <div class="video-stage video-stage-tall">
-          <video id="reel-video" muted playsinline controls preload="auto"></video>
+          <video id="reel-video" muted playsinline preload="auto"></video>
         </div>
         <div class="player-controls">
           <button class="ctrl-btn" id="reel-play" type="button">Play</button>
@@ -82,12 +80,9 @@
       const playBtn = document.getElementById('reel-play');
       const scrub = document.getElementById('reel-scrub');
       const timeLabel = document.getElementById('reel-time');
-      const partTabs = document.getElementById('reel-part-tabs');
-      const partTitle = document.getElementById('reel-part-title');
+      const rangeTitle = document.getElementById('reel-range-title');
       const metaEl = document.getElementById('reel-meta');
       const speedBtns = document.querySelectorAll('.speed-btn');
-
-      let activePartIdx = 0;
 
       function fmtTime(sec) {
         if (!Number.isFinite(sec) || sec < 0) return '0:00';
@@ -96,30 +91,19 @@
         return `${m}:${String(s).padStart(2, '0')}`;
       }
 
-      function loadPart(idx, autoplay) {
-        activePartIdx = idx;
-        const part = reel.parts[idx];
-        const prevRate = video.playbackRate || 1;
-        video.src = part.video_path;
-        video.load();
-        video.playbackRate = prevRate;
-        partTitle.textContent = part.label;
-        metaEl.innerHTML = `<span class="meta-chip">${part.size_mb.toFixed(1)} MB</span>`;
-        partTabs.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
-        if (autoplay) video.play().catch(() => {});
-      }
+      const endEp = String(reel.total_episodes - 1).padStart(3, '0');
+      rangeTitle.textContent = `Episodes 000–${endEp}`;
+      metaEl.innerHTML = `<span class="meta-chip">${reel.size_mb.toFixed(1)} MB</span>`;
 
-      reel.parts.forEach((part, idx) => {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'tab-btn' + (idx === 0 ? ' active' : '');
-        btn.textContent = part.label;
-        btn.addEventListener('click', () => loadPart(idx, true));
-        partTabs.appendChild(btn);
-      });
-      if (reel.parts.length <= 1) partTabs.hidden = true;
+      video.src = reel.video_path;
+      video.load();
+      video.play().catch(() => {});
 
       playBtn.addEventListener('click', () => {
+        if (video.paused) video.play().catch(() => {});
+        else video.pause();
+      });
+      video.addEventListener('click', () => {
         if (video.paused) video.play().catch(() => {});
         else video.pause();
       });
@@ -141,13 +125,6 @@
           speedBtns.forEach((b) => b.classList.toggle('active', b === btn));
         });
       });
-      video.addEventListener('ended', () => {
-        if (activePartIdx + 1 < reel.parts.length) {
-          loadPart(activePartIdx + 1, true);
-        }
-      });
-
-      loadPart(0, true);
     })();
   </script>
 </body>

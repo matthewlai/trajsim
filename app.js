@@ -41,6 +41,13 @@
     return el;
   }
 
+  function svgLogTickText(attrs, exp) {
+    const el = svgEl('text', attrs);
+    el.appendChild(document.createTextNode('10'));
+    el.appendChild(svgEl('tspan', { dy: -3.5, 'font-size': 7 }, String(exp)));
+    return el;
+  }
+
   function formatRuntime(sec) {
     if (sec < 0.01) return `${(sec * 1000).toFixed(1)} ms`;
     if (sec < 1) return `${sec.toFixed(3)} s`;
@@ -379,7 +386,7 @@
         return m.top + ph - ((lv - minLog) / (maxLog - minLog)) * ph;
       };
       for (let p = minLog; p <= maxLog; p++) {
-        yTicks.push({ val: Math.pow(10, p), label: `10^${p}` });
+        yTicks.push({ val: Math.pow(10, p), exp: p });
       }
     } else {
       const maxVal = Math.max(...items.map((it) => it.high), 1e-6) * 1.18;
@@ -396,10 +403,15 @@
         x1: m.left, y1: y, x2: W - m.right, y2: y,
         stroke: '#e2e8f0', 'stroke-dasharray': '3,3',
       }));
-      svg.appendChild(svgEl('text', {
+      const tickAttrs = {
         x: m.left - 7, y: y + 3.5, 'text-anchor': 'end',
         'font-size': 9.5, fill: '#64748b',
-      }, tick.label));
+      };
+      svg.appendChild(
+        tick.exp !== undefined
+          ? svgLogTickText(tickAttrs, tick.exp)
+          : svgEl('text', tickAttrs, tick.label)
+      );
     }
 
     svg.appendChild(svgEl('text', {
@@ -497,9 +509,9 @@
       svg.appendChild(svgEl('line', {
         x1: x, y1: m.top, x2: x, y2: m.top + ph, stroke: '#f1f5f9',
       }));
-      svg.appendChild(svgEl('text', {
+      svg.appendChild(svgLogTickText({
         x, y: m.top + ph + 15, 'text-anchor': 'middle', 'font-size': 9.5, fill: '#64748b',
-      }, `10^${p}`));
+      }, p));
     }
 
     svg.appendChild(svgEl('text', {

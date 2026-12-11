@@ -2520,69 +2520,69 @@
           "episode_index": 14,
           "num_objects": 10,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 15.617,
-              "final_rot_err": 2.502
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.741,
-              "final_rot_err": 1.576
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.19,
-              "final_rot_err": 1.661
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 2.28,
-              "final_rot_err": 1.8
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.96,
-              "final_rot_err": 1.69
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.986,
-              "final_rot_err": 1.957
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.683,
-              "final_rot_err": 1.94
-            },
-            "TrajSim": {
-              "final_trans_err": 1.96,
-              "final_rot_err": 1.69
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.933,
+              "final_rot_err": 1.65
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 5.63,
               "final_rot_err": 1.475
             },
-            "FIGNet*": {
-              "final_trans_err": 2.701,
-              "final_rot_err": 1.627
-            },
             "TrajSim1step": {
               "final_trans_err": 2.341,
               "final_rot_err": 1.93
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.568,
-              "final_rot_err": 1.867
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 13.155,
               "final_rot_err": 2.044
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.986,
+              "final_rot_err": 1.957
+            },
+            "FIGNet*": {
+              "final_trans_err": 2.701,
+              "final_rot_err": 1.627
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.568,
+              "final_rot_err": 1.867
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 2.28,
+              "final_rot_err": 1.8
+            },
+            "TrajSim": {
+              "final_trans_err": 1.96,
+              "final_rot_err": 1.69
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.741,
+              "final_rot_err": 1.576
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.683,
+              "final_rot_err": 1.94
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.19,
+              "final_rot_err": 1.661
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.616,
               "final_rot_err": 1.972
             },
+            "SDFSim": {
+              "final_trans_err": 15.617,
+              "final_rot_err": 2.502
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.96,
+              "final_rot_err": 1.69
+            },
             "TrajSim240step": {
               "final_trans_err": 2.452,
               "final_rot_err": 1.909
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.933,
-              "final_rot_err": 1.65
             }
           }
         },
@@ -2590,69 +2590,69 @@
           "episode_index": 26,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 16.478,
-              "final_rot_err": 2.66
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.061,
-              "final_rot_err": 1.73
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.816,
-              "final_rot_err": 1.627
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.726,
-              "final_rot_err": 1.556
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.101,
-              "final_rot_err": 1.767
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.503,
-              "final_rot_err": 2.265
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.464,
-              "final_rot_err": 2.09
-            },
-            "TrajSim": {
-              "final_trans_err": 2.101,
-              "final_rot_err": 1.767
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.849,
+              "final_rot_err": 1.795
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 5.993,
               "final_rot_err": 1.229
             },
-            "FIGNet*": {
-              "final_trans_err": 1.632,
-              "final_rot_err": 2.181
-            },
             "TrajSim1step": {
               "final_trans_err": 2.932,
               "final_rot_err": 1.763
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.858,
-              "final_rot_err": 1.415
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.977,
               "final_rot_err": 1.081
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.503,
+              "final_rot_err": 2.265
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.632,
+              "final_rot_err": 2.181
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.858,
+              "final_rot_err": 1.415
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.726,
+              "final_rot_err": 1.556
+            },
+            "TrajSim": {
+              "final_trans_err": 2.101,
+              "final_rot_err": 1.767
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.061,
+              "final_rot_err": 1.73
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.464,
+              "final_rot_err": 2.09
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.816,
+              "final_rot_err": 1.627
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.173,
               "final_rot_err": 2.061
             },
+            "SDFSim": {
+              "final_trans_err": 16.478,
+              "final_rot_err": 2.66
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.101,
+              "final_rot_err": 1.767
+            },
             "TrajSim240step": {
               "final_trans_err": 2.424,
               "final_rot_err": 2.004
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.849,
-              "final_rot_err": 1.795
             }
           }
         },
@@ -2660,69 +2660,69 @@
           "episode_index": 27,
           "num_objects": 6,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 11.171,
-              "final_rot_err": 2.395
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.513,
-              "final_rot_err": 0.848
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.988,
-              "final_rot_err": 1.692
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.61,
-              "final_rot_err": 1.788
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.732,
-              "final_rot_err": 1.181
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.064,
-              "final_rot_err": 1.223
-            },
-            "TrajSim5step": {
-              "final_trans_err": 3.402,
-              "final_rot_err": 1.769
-            },
-            "TrajSim": {
-              "final_trans_err": 1.732,
-              "final_rot_err": 1.181
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.984,
+              "final_rot_err": 1.908
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 5.581,
               "final_rot_err": 2.227
             },
-            "FIGNet*": {
-              "final_trans_err": 3.719,
-              "final_rot_err": 2.514
-            },
             "TrajSim1step": {
               "final_trans_err": 2.53,
               "final_rot_err": 1.562
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.125,
-              "final_rot_err": 1.445
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 3.597,
               "final_rot_err": 1.73
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.064,
+              "final_rot_err": 1.223
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.719,
+              "final_rot_err": 2.514
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.125,
+              "final_rot_err": 1.445
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.61,
+              "final_rot_err": 1.788
+            },
+            "TrajSim": {
+              "final_trans_err": 1.732,
+              "final_rot_err": 1.181
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.513,
+              "final_rot_err": 0.848
+            },
+            "TrajSim5step": {
+              "final_trans_err": 3.402,
+              "final_rot_err": 1.769
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.988,
+              "final_rot_err": 1.692
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.486,
               "final_rot_err": 1.142
             },
+            "SDFSim": {
+              "final_trans_err": 11.171,
+              "final_rot_err": 2.395
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.732,
+              "final_rot_err": 1.181
+            },
             "TrajSim240step": {
               "final_trans_err": 2.4,
               "final_rot_err": 1.304
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.984,
-              "final_rot_err": 1.908
             }
           }
         },
@@ -2730,69 +2730,69 @@
           "episode_index": 29,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 19.647,
-              "final_rot_err": 2.473
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 3.482,
-              "final_rot_err": 2.114
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.344,
-              "final_rot_err": 1.506
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 4.098,
-              "final_rot_err": 1.949
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.501,
-              "final_rot_err": 1.653
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 3.477,
-              "final_rot_err": 1.662
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.681,
-              "final_rot_err": 1.968
-            },
-            "TrajSim": {
-              "final_trans_err": 2.501,
-              "final_rot_err": 1.653
+            "MuJoCo (2ms)": {
+              "final_trans_err": 3.826,
+              "final_rot_err": 2.206
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 21.644,
               "final_rot_err": 2.536
             },
-            "FIGNet*": {
-              "final_trans_err": 3.988,
-              "final_rot_err": 1.838
-            },
             "TrajSim1step": {
               "final_trans_err": 3.098,
               "final_rot_err": 1.936
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.652,
-              "final_rot_err": 1.377
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 5.256,
               "final_rot_err": 2.396
             },
+            "TrajSimEnc": {
+              "final_trans_err": 3.477,
+              "final_rot_err": 1.662
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.988,
+              "final_rot_err": 1.838
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.652,
+              "final_rot_err": 1.377
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 4.098,
+              "final_rot_err": 1.949
+            },
+            "TrajSim": {
+              "final_trans_err": 2.501,
+              "final_rot_err": 1.653
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 3.482,
+              "final_rot_err": 2.114
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.681,
+              "final_rot_err": 1.968
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.344,
+              "final_rot_err": 1.506
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.89,
               "final_rot_err": 1.815
             },
+            "SDFSim": {
+              "final_trans_err": 19.647,
+              "final_rot_err": 2.473
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.501,
+              "final_rot_err": 1.653
+            },
             "TrajSim240step": {
               "final_trans_err": 2.443,
               "final_rot_err": 1.483
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 3.826,
-              "final_rot_err": 2.206
             }
           }
         },
@@ -2800,69 +2800,69 @@
           "episode_index": 31,
           "num_objects": 9,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 15.592,
-              "final_rot_err": 2.07
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.677,
-              "final_rot_err": 1.516
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 3.445,
-              "final_rot_err": 2.026
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.933,
-              "final_rot_err": 1.937
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.324,
-              "final_rot_err": 1.995
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 3.334,
-              "final_rot_err": 2.156
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.107,
-              "final_rot_err": 1.542
-            },
-            "TrajSim": {
-              "final_trans_err": 2.324,
-              "final_rot_err": 1.995
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.215,
+              "final_rot_err": 1.689
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 6.081,
               "final_rot_err": 1.83
             },
-            "FIGNet*": {
-              "final_trans_err": 2.504,
-              "final_rot_err": 1.976
-            },
             "TrajSim1step": {
               "final_trans_err": 2.875,
               "final_rot_err": 2.267
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.64,
-              "final_rot_err": 1.942
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 5.692,
               "final_rot_err": 2.375
             },
+            "TrajSimEnc": {
+              "final_trans_err": 3.334,
+              "final_rot_err": 2.156
+            },
+            "FIGNet*": {
+              "final_trans_err": 2.504,
+              "final_rot_err": 1.976
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.64,
+              "final_rot_err": 1.942
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.933,
+              "final_rot_err": 1.937
+            },
+            "TrajSim": {
+              "final_trans_err": 2.324,
+              "final_rot_err": 1.995
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.677,
+              "final_rot_err": 1.516
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.107,
+              "final_rot_err": 1.542
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 3.445,
+              "final_rot_err": 2.026
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.517,
               "final_rot_err": 1.714
             },
+            "SDFSim": {
+              "final_trans_err": 15.592,
+              "final_rot_err": 2.07
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.324,
+              "final_rot_err": 1.995
+            },
             "TrajSim240step": {
               "final_trans_err": 3.103,
               "final_rot_err": 1.991
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.215,
-              "final_rot_err": 1.689
             }
           }
         },
@@ -2870,69 +2870,69 @@
           "episode_index": 35,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 14.261,
-              "final_rot_err": 1.857
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.956,
-              "final_rot_err": 1.792
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.158,
-              "final_rot_err": 1.91
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 2.196,
-              "final_rot_err": 1.371
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.817,
-              "final_rot_err": 1.938
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.995,
-              "final_rot_err": 1.833
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.564,
-              "final_rot_err": 1.299
-            },
-            "TrajSim": {
-              "final_trans_err": 1.817,
-              "final_rot_err": 1.938
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.833,
+              "final_rot_err": 0.961
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.097,
               "final_rot_err": 1.912
             },
-            "FIGNet*": {
-              "final_trans_err": 5.828,
-              "final_rot_err": 1.738
-            },
             "TrajSim1step": {
               "final_trans_err": 2.261,
               "final_rot_err": 1.744
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.252,
-              "final_rot_err": 1.989
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.967,
               "final_rot_err": 1.995
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.995,
+              "final_rot_err": 1.833
+            },
+            "FIGNet*": {
+              "final_trans_err": 5.828,
+              "final_rot_err": 1.738
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.252,
+              "final_rot_err": 1.989
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 2.196,
+              "final_rot_err": 1.371
+            },
+            "TrajSim": {
+              "final_trans_err": 1.817,
+              "final_rot_err": 1.938
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.956,
+              "final_rot_err": 1.792
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.564,
+              "final_rot_err": 1.299
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.158,
+              "final_rot_err": 1.91
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.797,
               "final_rot_err": 1.877
             },
+            "SDFSim": {
+              "final_trans_err": 14.261,
+              "final_rot_err": 1.857
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.817,
+              "final_rot_err": 1.938
+            },
             "TrajSim240step": {
               "final_trans_err": 2.818,
               "final_rot_err": 1.749
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.833,
-              "final_rot_err": 0.961
             }
           }
         },
@@ -2940,69 +2940,69 @@
           "episode_index": 49,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 20.68,
-              "final_rot_err": 2.251
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.838,
-              "final_rot_err": 2.071
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.686,
-              "final_rot_err": 1.97
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 2.588,
-              "final_rot_err": 2.056
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.565,
-              "final_rot_err": 1.974
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 3.234,
-              "final_rot_err": 1.982
-            },
-            "TrajSim5step": {
-              "final_trans_err": 3.29,
-              "final_rot_err": 1.423
-            },
-            "TrajSim": {
-              "final_trans_err": 2.565,
-              "final_rot_err": 1.974
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.931,
+              "final_rot_err": 1.646
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 4.799,
               "final_rot_err": 2.097
             },
-            "FIGNet*": {
-              "final_trans_err": 4.588,
-              "final_rot_err": 2.096
-            },
             "TrajSim1step": {
               "final_trans_err": 3.008,
               "final_rot_err": 1.925
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.754,
-              "final_rot_err": 1.836
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 5.236,
               "final_rot_err": 1.682
             },
+            "TrajSimEnc": {
+              "final_trans_err": 3.234,
+              "final_rot_err": 1.982
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.588,
+              "final_rot_err": 2.096
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.754,
+              "final_rot_err": 1.836
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 2.588,
+              "final_rot_err": 2.056
+            },
+            "TrajSim": {
+              "final_trans_err": 2.565,
+              "final_rot_err": 1.974
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.838,
+              "final_rot_err": 2.071
+            },
+            "TrajSim5step": {
+              "final_trans_err": 3.29,
+              "final_rot_err": 1.423
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.686,
+              "final_rot_err": 1.97
+            },
             "TrajSimNoPF": {
               "final_trans_err": 3.09,
               "final_rot_err": 2.478
             },
+            "SDFSim": {
+              "final_trans_err": 20.68,
+              "final_rot_err": 2.251
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.565,
+              "final_rot_err": 1.974
+            },
             "TrajSim240step": {
               "final_trans_err": 2.914,
               "final_rot_err": 1.956
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.931,
-              "final_rot_err": 1.646
             }
           }
         },
@@ -3010,69 +3010,69 @@
           "episode_index": 52,
           "num_objects": 6,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 15.759,
-              "final_rot_err": 2.801
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.351,
-              "final_rot_err": 1.737
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.566,
-              "final_rot_err": 2.087
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.33,
-              "final_rot_err": 1.484
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.009,
-              "final_rot_err": 2.233
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.447,
-              "final_rot_err": 1.918
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.205,
-              "final_rot_err": 2.021
-            },
-            "TrajSim": {
-              "final_trans_err": 2.009,
-              "final_rot_err": 2.233
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.404,
+              "final_rot_err": 1.819
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 8.671,
               "final_rot_err": 1.861
             },
-            "FIGNet*": {
-              "final_trans_err": 1.836,
-              "final_rot_err": 2.196
-            },
             "TrajSim1step": {
               "final_trans_err": 3.988,
               "final_rot_err": 2.228
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.779,
-              "final_rot_err": 1.883
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 3.403,
               "final_rot_err": 1.794
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.447,
+              "final_rot_err": 1.918
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.836,
+              "final_rot_err": 2.196
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.779,
+              "final_rot_err": 1.883
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.33,
+              "final_rot_err": 1.484
+            },
+            "TrajSim": {
+              "final_trans_err": 2.009,
+              "final_rot_err": 2.233
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.351,
+              "final_rot_err": 1.737
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.205,
+              "final_rot_err": 2.021
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.566,
+              "final_rot_err": 2.087
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.261,
               "final_rot_err": 1.968
             },
+            "SDFSim": {
+              "final_trans_err": 15.759,
+              "final_rot_err": 2.801
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.009,
+              "final_rot_err": 2.233
+            },
             "TrajSim240step": {
               "final_trans_err": 2.215,
               "final_rot_err": 2.213
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.404,
-              "final_rot_err": 1.819
             }
           }
         },
@@ -3080,69 +3080,69 @@
           "episode_index": 59,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 15.749,
-              "final_rot_err": 1.426
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.623,
-              "final_rot_err": 1.336
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.688,
-              "final_rot_err": 1.386
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.157,
-              "final_rot_err": 1.307
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.591,
-              "final_rot_err": 1.564
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.961,
-              "final_rot_err": 1.313
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.426,
-              "final_rot_err": 0.894
-            },
-            "TrajSim": {
-              "final_trans_err": 1.591,
-              "final_rot_err": 1.564
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.459,
+              "final_rot_err": 0.58
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 1.888,
               "final_rot_err": 1.35
             },
-            "FIGNet*": {
-              "final_trans_err": 3.904,
-              "final_rot_err": 1.222
-            },
             "TrajSim1step": {
               "final_trans_err": 2.901,
               "final_rot_err": 1.15
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.102,
-              "final_rot_err": 1.064
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.871,
               "final_rot_err": 1.173
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.961,
+              "final_rot_err": 1.313
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.904,
+              "final_rot_err": 1.222
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.102,
+              "final_rot_err": 1.064
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.157,
+              "final_rot_err": 1.307
+            },
+            "TrajSim": {
+              "final_trans_err": 1.591,
+              "final_rot_err": 1.564
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.623,
+              "final_rot_err": 1.336
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.426,
+              "final_rot_err": 0.894
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.688,
+              "final_rot_err": 1.386
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.864,
               "final_rot_err": 0.756
             },
+            "SDFSim": {
+              "final_trans_err": 15.749,
+              "final_rot_err": 1.426
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.591,
+              "final_rot_err": 1.564
+            },
             "TrajSim240step": {
               "final_trans_err": 1.979,
               "final_rot_err": 1.148
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.459,
-              "final_rot_err": 0.58
             }
           }
         },
@@ -3150,69 +3150,69 @@
           "episode_index": 63,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 11.363,
-              "final_rot_err": 2.258
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.522,
-              "final_rot_err": 1.889
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.758,
-              "final_rot_err": 1.729
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.261,
-              "final_rot_err": 1.515
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.652,
-              "final_rot_err": 1.132
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 4.064,
-              "final_rot_err": 1.532
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.987,
-              "final_rot_err": 1.672
-            },
-            "TrajSim": {
-              "final_trans_err": 1.652,
-              "final_rot_err": 1.132
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.725,
+              "final_rot_err": 1.078
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 6.915,
               "final_rot_err": 2.169
             },
-            "FIGNet*": {
-              "final_trans_err": 3.554,
-              "final_rot_err": 2.311
-            },
             "TrajSim1step": {
               "final_trans_err": 1.25,
               "final_rot_err": 1.76
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.162,
-              "final_rot_err": 1.431
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.426,
               "final_rot_err": 1.443
             },
+            "TrajSimEnc": {
+              "final_trans_err": 4.064,
+              "final_rot_err": 1.532
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.554,
+              "final_rot_err": 2.311
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.162,
+              "final_rot_err": 1.431
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.261,
+              "final_rot_err": 1.515
+            },
+            "TrajSim": {
+              "final_trans_err": 1.652,
+              "final_rot_err": 1.132
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.522,
+              "final_rot_err": 1.889
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.987,
+              "final_rot_err": 1.672
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.758,
+              "final_rot_err": 1.729
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.073,
               "final_rot_err": 1.965
             },
+            "SDFSim": {
+              "final_trans_err": 11.363,
+              "final_rot_err": 2.258
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.652,
+              "final_rot_err": 1.132
+            },
             "TrajSim240step": {
               "final_trans_err": 2.492,
               "final_rot_err": 1.209
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.725,
-              "final_rot_err": 1.078
             }
           }
         },
@@ -3220,69 +3220,69 @@
           "episode_index": 73,
           "num_objects": 10,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 12.685,
-              "final_rot_err": 2.118
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.227,
-              "final_rot_err": 2.34
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.229,
-              "final_rot_err": 1.877
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.484,
-              "final_rot_err": 1.499
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.183,
-              "final_rot_err": 1.911
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.095,
-              "final_rot_err": 1.406
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.615,
-              "final_rot_err": 2.086
-            },
-            "TrajSim": {
-              "final_trans_err": 2.183,
-              "final_rot_err": 1.911
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.617,
+              "final_rot_err": 1.268
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 23.453,
               "final_rot_err": 2.345
             },
-            "FIGNet*": {
-              "final_trans_err": 1.581,
-              "final_rot_err": 1.846
-            },
             "TrajSim1step": {
               "final_trans_err": 1.826,
               "final_rot_err": 2.167
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.487,
-              "final_rot_err": 2.087
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.852,
               "final_rot_err": 1.042
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.095,
+              "final_rot_err": 1.406
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.581,
+              "final_rot_err": 1.846
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.487,
+              "final_rot_err": 2.087
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.484,
+              "final_rot_err": 1.499
+            },
+            "TrajSim": {
+              "final_trans_err": 2.183,
+              "final_rot_err": 1.911
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.227,
+              "final_rot_err": 2.34
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.615,
+              "final_rot_err": 2.086
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.229,
+              "final_rot_err": 1.877
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.475,
               "final_rot_err": 2.074
             },
+            "SDFSim": {
+              "final_trans_err": 12.685,
+              "final_rot_err": 2.118
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.183,
+              "final_rot_err": 1.911
+            },
             "TrajSim240step": {
               "final_trans_err": 1.68,
               "final_rot_err": 1.526
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.617,
-              "final_rot_err": 1.268
             }
           }
         },
@@ -3290,69 +3290,69 @@
           "episode_index": 76,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 14.329,
-              "final_rot_err": 2.091
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.524,
-              "final_rot_err": 1.594
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.745,
-              "final_rot_err": 1.471
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 2.12,
-              "final_rot_err": 1.416
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.632,
-              "final_rot_err": 1.58
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.016,
-              "final_rot_err": 1.743
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.465,
-              "final_rot_err": 1.841
-            },
-            "TrajSim": {
-              "final_trans_err": 1.632,
-              "final_rot_err": 1.58
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.605,
+              "final_rot_err": 1.779
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 9.343,
               "final_rot_err": 1.796
             },
-            "FIGNet*": {
-              "final_trans_err": 5.274,
-              "final_rot_err": 1.828
-            },
             "TrajSim1step": {
               "final_trans_err": 1.821,
               "final_rot_err": 1.909
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.487,
-              "final_rot_err": 1.819
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.234,
               "final_rot_err": 1.415
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.016,
+              "final_rot_err": 1.743
+            },
+            "FIGNet*": {
+              "final_trans_err": 5.274,
+              "final_rot_err": 1.828
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.487,
+              "final_rot_err": 1.819
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 2.12,
+              "final_rot_err": 1.416
+            },
+            "TrajSim": {
+              "final_trans_err": 1.632,
+              "final_rot_err": 1.58
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.524,
+              "final_rot_err": 1.594
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.465,
+              "final_rot_err": 1.841
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.745,
+              "final_rot_err": 1.471
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.702,
               "final_rot_err": 1.75
             },
+            "SDFSim": {
+              "final_trans_err": 14.329,
+              "final_rot_err": 2.091
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.632,
+              "final_rot_err": 1.58
+            },
             "TrajSim240step": {
               "final_trans_err": 2.088,
               "final_rot_err": 1.457
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.605,
-              "final_rot_err": 1.779
             }
           }
         },
@@ -3360,69 +3360,69 @@
           "episode_index": 79,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 12.327,
-              "final_rot_err": 2.423
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.64,
-              "final_rot_err": 1.006
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.966,
-              "final_rot_err": 1.321
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.403,
-              "final_rot_err": 1.49
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.846,
-              "final_rot_err": 1.399
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.335,
-              "final_rot_err": 1.401
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.87,
-              "final_rot_err": 1.51
-            },
-            "TrajSim": {
-              "final_trans_err": 1.846,
-              "final_rot_err": 1.399
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.408,
+              "final_rot_err": 1.342
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.467,
               "final_rot_err": 1.591
             },
-            "FIGNet*": {
-              "final_trans_err": 2.571,
-              "final_rot_err": 1.606
-            },
             "TrajSim1step": {
               "final_trans_err": 2.349,
               "final_rot_err": 1.14
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.715,
-              "final_rot_err": 1.022
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 3.397,
               "final_rot_err": 1.964
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.335,
+              "final_rot_err": 1.401
+            },
+            "FIGNet*": {
+              "final_trans_err": 2.571,
+              "final_rot_err": 1.606
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.715,
+              "final_rot_err": 1.022
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.403,
+              "final_rot_err": 1.49
+            },
+            "TrajSim": {
+              "final_trans_err": 1.846,
+              "final_rot_err": 1.399
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.64,
+              "final_rot_err": 1.006
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.87,
+              "final_rot_err": 1.51
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.966,
+              "final_rot_err": 1.321
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.583,
               "final_rot_err": 1.41
             },
+            "SDFSim": {
+              "final_trans_err": 12.327,
+              "final_rot_err": 2.423
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.846,
+              "final_rot_err": 1.399
+            },
             "TrajSim240step": {
               "final_trans_err": 2.085,
               "final_rot_err": 0.843
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.408,
-              "final_rot_err": 1.342
             }
           }
         },
@@ -3430,69 +3430,69 @@
           "episode_index": 82,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 15.35,
-              "final_rot_err": 2.491
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 3.437,
-              "final_rot_err": 2.184
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 3.498,
-              "final_rot_err": 2.321
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.895,
-              "final_rot_err": 2.226
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.337,
-              "final_rot_err": 1.885
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.98,
-              "final_rot_err": 2.496
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.762,
-              "final_rot_err": 2.285
-            },
-            "TrajSim": {
-              "final_trans_err": 2.337,
-              "final_rot_err": 1.885
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.543,
+              "final_rot_err": 1.717
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 7.425,
               "final_rot_err": 1.833
             },
-            "FIGNet*": {
-              "final_trans_err": 3.685,
-              "final_rot_err": 2.41
-            },
             "TrajSim1step": {
               "final_trans_err": 2.381,
               "final_rot_err": 2.091
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.377,
-              "final_rot_err": 2.16
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 3.167,
               "final_rot_err": 2.162
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.98,
+              "final_rot_err": 2.496
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.685,
+              "final_rot_err": 2.41
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.377,
+              "final_rot_err": 2.16
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.895,
+              "final_rot_err": 2.226
+            },
+            "TrajSim": {
+              "final_trans_err": 2.337,
+              "final_rot_err": 1.885
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 3.437,
+              "final_rot_err": 2.184
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.762,
+              "final_rot_err": 2.285
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 3.498,
+              "final_rot_err": 2.321
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.298,
               "final_rot_err": 2.195
             },
+            "SDFSim": {
+              "final_trans_err": 15.35,
+              "final_rot_err": 2.491
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.337,
+              "final_rot_err": 1.885
+            },
             "TrajSim240step": {
               "final_trans_err": 2.41,
               "final_rot_err": 1.681
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.543,
-              "final_rot_err": 1.717
             }
           }
         },
@@ -3500,69 +3500,69 @@
           "episode_index": 95,
           "num_objects": 7,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 16.033,
-              "final_rot_err": 2.159
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.882,
-              "final_rot_err": 2.105
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 3.364,
-              "final_rot_err": 2.113
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 2.512,
-              "final_rot_err": 1.842
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.272,
-              "final_rot_err": 1.973
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 3.206,
-              "final_rot_err": 2.568
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.696,
-              "final_rot_err": 1.503
-            },
-            "TrajSim": {
-              "final_trans_err": 2.272,
-              "final_rot_err": 1.973
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.779,
+              "final_rot_err": 1.446
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.75,
               "final_rot_err": 2.404
             },
-            "FIGNet*": {
-              "final_trans_err": 4.118,
-              "final_rot_err": 1.955
-            },
             "TrajSim1step": {
               "final_trans_err": 3.349,
               "final_rot_err": 2.267
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.335,
-              "final_rot_err": 1.319
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.926,
               "final_rot_err": 1.966
             },
+            "TrajSimEnc": {
+              "final_trans_err": 3.206,
+              "final_rot_err": 2.568
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.118,
+              "final_rot_err": 1.955
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.335,
+              "final_rot_err": 1.319
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 2.512,
+              "final_rot_err": 1.842
+            },
+            "TrajSim": {
+              "final_trans_err": 2.272,
+              "final_rot_err": 1.973
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.882,
+              "final_rot_err": 2.105
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.696,
+              "final_rot_err": 1.503
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 3.364,
+              "final_rot_err": 2.113
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.973,
               "final_rot_err": 1.669
             },
+            "SDFSim": {
+              "final_trans_err": 16.033,
+              "final_rot_err": 2.159
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.272,
+              "final_rot_err": 1.973
+            },
             "TrajSim240step": {
               "final_trans_err": 2.459,
               "final_rot_err": 1.76
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.779,
-              "final_rot_err": 1.446
             }
           }
         }
@@ -6088,69 +6088,69 @@
           "episode_index": 25,
           "num_objects": 9,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 5.981,
-              "final_rot_err": 2.472
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.283,
-              "final_rot_err": 1.882
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.39,
-              "final_rot_err": 1.744
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.54,
-              "final_rot_err": 1.489
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.754,
-              "final_rot_err": 1.897
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.064,
-              "final_rot_err": 1.991
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.013,
-              "final_rot_err": 1.678
-            },
-            "TrajSim": {
-              "final_trans_err": 1.754,
-              "final_rot_err": 1.897
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.03,
+              "final_rot_err": 1.422
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.468,
               "final_rot_err": 1.737
             },
-            "FIGNet*": {
-              "final_trans_err": 5.659,
-              "final_rot_err": 1.978
-            },
             "TrajSim1step": {
               "final_trans_err": 2.522,
               "final_rot_err": 1.614
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.819,
-              "final_rot_err": 1.921
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.589,
               "final_rot_err": 1.381
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.064,
+              "final_rot_err": 1.991
+            },
+            "FIGNet*": {
+              "final_trans_err": 5.659,
+              "final_rot_err": 1.978
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.819,
+              "final_rot_err": 1.921
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.54,
+              "final_rot_err": 1.489
+            },
+            "TrajSim": {
+              "final_trans_err": 1.754,
+              "final_rot_err": 1.897
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.283,
+              "final_rot_err": 1.882
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.013,
+              "final_rot_err": 1.678
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.39,
+              "final_rot_err": 1.744
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.053,
               "final_rot_err": 1.821
             },
+            "SDFSim": {
+              "final_trans_err": 5.981,
+              "final_rot_err": 2.472
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.754,
+              "final_rot_err": 1.897
+            },
             "TrajSim240step": {
               "final_trans_err": 2.238,
               "final_rot_err": 1.965
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.03,
-              "final_rot_err": 1.422
             }
           }
         },
@@ -6158,69 +6158,69 @@
           "episode_index": 28,
           "num_objects": 7,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 7.085,
-              "final_rot_err": 1.69
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.754,
-              "final_rot_err": 2.16
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.305,
-              "final_rot_err": 1.846
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 2.846,
-              "final_rot_err": 1.603
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.578,
-              "final_rot_err": 2.516
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.243,
-              "final_rot_err": 2.228
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.704,
-              "final_rot_err": 2.184
-            },
-            "TrajSim": {
-              "final_trans_err": 1.578,
-              "final_rot_err": 2.516
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.696,
+              "final_rot_err": 2.53
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 9.318,
               "final_rot_err": 2.387
             },
-            "FIGNet*": {
-              "final_trans_err": 4.202,
-              "final_rot_err": 2.25
-            },
             "TrajSim1step": {
               "final_trans_err": 2.589,
               "final_rot_err": 3.028
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.846,
-              "final_rot_err": 2.571
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 3.997,
               "final_rot_err": 2.302
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.243,
+              "final_rot_err": 2.228
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.202,
+              "final_rot_err": 2.25
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.846,
+              "final_rot_err": 2.571
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 2.846,
+              "final_rot_err": 1.603
+            },
+            "TrajSim": {
+              "final_trans_err": 1.578,
+              "final_rot_err": 2.516
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.754,
+              "final_rot_err": 2.16
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.704,
+              "final_rot_err": 2.184
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.305,
+              "final_rot_err": 1.846
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.054,
               "final_rot_err": 2.263
             },
+            "SDFSim": {
+              "final_trans_err": 7.085,
+              "final_rot_err": 1.69
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.578,
+              "final_rot_err": 2.516
+            },
             "TrajSim240step": {
               "final_trans_err": 1.681,
               "final_rot_err": 2.356
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.696,
-              "final_rot_err": 2.53
             }
           }
         },
@@ -6228,69 +6228,69 @@
           "episode_index": 39,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 7.634,
-              "final_rot_err": 1.736
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.232,
-              "final_rot_err": 1.815
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.209,
-              "final_rot_err": 1.469
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.659,
-              "final_rot_err": 1.469
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.012,
-              "final_rot_err": 2.063
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.903,
-              "final_rot_err": 1.385
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.549,
-              "final_rot_err": 1.39
-            },
-            "TrajSim": {
-              "final_trans_err": 1.012,
-              "final_rot_err": 2.063
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.0,
+              "final_rot_err": 1.623
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 7.966,
               "final_rot_err": 1.518
             },
-            "FIGNet*": {
-              "final_trans_err": 3.524,
-              "final_rot_err": 2.032
-            },
             "TrajSim1step": {
               "final_trans_err": 2.204,
               "final_rot_err": 1.211
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.938,
-              "final_rot_err": 1.886
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 4.358,
               "final_rot_err": 1.704
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.903,
+              "final_rot_err": 1.385
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.524,
+              "final_rot_err": 2.032
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.938,
+              "final_rot_err": 1.886
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.659,
+              "final_rot_err": 1.469
+            },
+            "TrajSim": {
+              "final_trans_err": 1.012,
+              "final_rot_err": 2.063
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.232,
+              "final_rot_err": 1.815
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.549,
+              "final_rot_err": 1.39
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.209,
+              "final_rot_err": 1.469
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.226,
               "final_rot_err": 1.541
             },
+            "SDFSim": {
+              "final_trans_err": 7.634,
+              "final_rot_err": 1.736
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.012,
+              "final_rot_err": 2.063
+            },
             "TrajSim240step": {
               "final_trans_err": 1.822,
               "final_rot_err": 1.749
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.0,
-              "final_rot_err": 1.623
             }
           }
         },
@@ -6298,69 +6298,69 @@
           "episode_index": 48,
           "num_objects": 9,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 6.207,
-              "final_rot_err": 2.318
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 3.224,
-              "final_rot_err": 1.925
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.558,
-              "final_rot_err": 2.07
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.944,
-              "final_rot_err": 1.303
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.456,
-              "final_rot_err": 1.824
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.231,
-              "final_rot_err": 1.988
-            },
-            "TrajSim5step": {
-              "final_trans_err": 3.245,
-              "final_rot_err": 1.731
-            },
-            "TrajSim": {
-              "final_trans_err": 2.456,
-              "final_rot_err": 1.824
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.043,
+              "final_rot_err": 1.428
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 2.978,
               "final_rot_err": 1.782
             },
-            "FIGNet*": {
-              "final_trans_err": 4.516,
-              "final_rot_err": 2.18
-            },
             "TrajSim1step": {
               "final_trans_err": 3.153,
               "final_rot_err": 2.206
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.517,
-              "final_rot_err": 2.027
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.378,
               "final_rot_err": 2.105
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.231,
+              "final_rot_err": 1.988
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.516,
+              "final_rot_err": 2.18
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.517,
+              "final_rot_err": 2.027
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.944,
+              "final_rot_err": 1.303
+            },
+            "TrajSim": {
+              "final_trans_err": 2.456,
+              "final_rot_err": 1.824
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 3.224,
+              "final_rot_err": 1.925
+            },
+            "TrajSim5step": {
+              "final_trans_err": 3.245,
+              "final_rot_err": 1.731
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.558,
+              "final_rot_err": 2.07
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.554,
               "final_rot_err": 2.105
             },
+            "SDFSim": {
+              "final_trans_err": 6.207,
+              "final_rot_err": 2.318
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.456,
+              "final_rot_err": 1.824
+            },
             "TrajSim240step": {
               "final_trans_err": 3.108,
               "final_rot_err": 2.097
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.043,
-              "final_rot_err": 1.428
             }
           }
         },
@@ -6368,69 +6368,69 @@
           "episode_index": 51,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 5.826,
-              "final_rot_err": 2.465
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.822,
-              "final_rot_err": 1.429
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 3.45,
-              "final_rot_err": 1.262
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.46,
-              "final_rot_err": 1.471
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.613,
-              "final_rot_err": 1.499
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 3.674,
-              "final_rot_err": 1.813
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.909,
-              "final_rot_err": 1.651
-            },
-            "TrajSim": {
-              "final_trans_err": 2.613,
-              "final_rot_err": 1.499
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.23,
+              "final_rot_err": 1.377
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.654,
               "final_rot_err": 1.515
             },
-            "FIGNet*": {
-              "final_trans_err": 4.949,
-              "final_rot_err": 1.716
-            },
             "TrajSim1step": {
               "final_trans_err": 2.779,
               "final_rot_err": 1.175
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.51,
-              "final_rot_err": 1.451
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.819,
               "final_rot_err": 1.185
             },
+            "TrajSimEnc": {
+              "final_trans_err": 3.674,
+              "final_rot_err": 1.813
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.949,
+              "final_rot_err": 1.716
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.51,
+              "final_rot_err": 1.451
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.46,
+              "final_rot_err": 1.471
+            },
+            "TrajSim": {
+              "final_trans_err": 2.613,
+              "final_rot_err": 1.499
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.822,
+              "final_rot_err": 1.429
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.909,
+              "final_rot_err": 1.651
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 3.45,
+              "final_rot_err": 1.262
+            },
             "TrajSimNoPF": {
               "final_trans_err": 3.393,
               "final_rot_err": 1.606
             },
+            "SDFSim": {
+              "final_trans_err": 5.826,
+              "final_rot_err": 2.465
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.613,
+              "final_rot_err": 1.499
+            },
             "TrajSim240step": {
               "final_trans_err": 3.045,
               "final_rot_err": 0.97
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.23,
-              "final_rot_err": 1.377
             }
           }
         },
@@ -6438,69 +6438,69 @@
           "episode_index": 57,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 5.831,
-              "final_rot_err": 1.735
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.604,
-              "final_rot_err": 1.989
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.647,
-              "final_rot_err": 1.992
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.217,
-              "final_rot_err": 1.33
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.606,
-              "final_rot_err": 2.154
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.453,
-              "final_rot_err": 2.353
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.216,
-              "final_rot_err": 2.18
-            },
-            "TrajSim": {
-              "final_trans_err": 1.606,
-              "final_rot_err": 2.154
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.909,
+              "final_rot_err": 1.751
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 0.897,
               "final_rot_err": 1.52
             },
-            "FIGNet*": {
-              "final_trans_err": 3.195,
-              "final_rot_err": 2.384
-            },
             "TrajSim1step": {
               "final_trans_err": 1.382,
               "final_rot_err": 2.485
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.27,
-              "final_rot_err": 1.967
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.342,
               "final_rot_err": 1.681
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.453,
+              "final_rot_err": 2.353
+            },
+            "FIGNet*": {
+              "final_trans_err": 3.195,
+              "final_rot_err": 2.384
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.27,
+              "final_rot_err": 1.967
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.217,
+              "final_rot_err": 1.33
+            },
+            "TrajSim": {
+              "final_trans_err": 1.606,
+              "final_rot_err": 2.154
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.604,
+              "final_rot_err": 1.989
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.216,
+              "final_rot_err": 2.18
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.647,
+              "final_rot_err": 1.992
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.597,
               "final_rot_err": 2.262
             },
+            "SDFSim": {
+              "final_trans_err": 5.831,
+              "final_rot_err": 1.735
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.606,
+              "final_rot_err": 2.154
+            },
             "TrajSim240step": {
               "final_trans_err": 1.612,
               "final_rot_err": 2.402
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.909,
-              "final_rot_err": 1.751
             }
           }
         },
@@ -6508,69 +6508,69 @@
           "episode_index": 73,
           "num_objects": 7,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 8.417,
-              "final_rot_err": 2.423
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.637,
-              "final_rot_err": 1.697
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.089,
-              "final_rot_err": 1.433
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.174,
-              "final_rot_err": 1.126
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.996,
-              "final_rot_err": 1.453
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.166,
-              "final_rot_err": 1.004
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.406,
-              "final_rot_err": 2.083
-            },
-            "TrajSim": {
-              "final_trans_err": 1.996,
-              "final_rot_err": 1.453
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.466,
+              "final_rot_err": 1.516
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.955,
               "final_rot_err": 1.924
             },
-            "FIGNet*": {
-              "final_trans_err": 4.93,
-              "final_rot_err": 1.567
-            },
             "TrajSim1step": {
               "final_trans_err": 2.406,
               "final_rot_err": 1.956
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.75,
-              "final_rot_err": 1.545
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.208,
               "final_rot_err": 1.49
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.166,
+              "final_rot_err": 1.004
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.93,
+              "final_rot_err": 1.567
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.75,
+              "final_rot_err": 1.545
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.174,
+              "final_rot_err": 1.126
+            },
+            "TrajSim": {
+              "final_trans_err": 1.996,
+              "final_rot_err": 1.453
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.637,
+              "final_rot_err": 1.697
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.406,
+              "final_rot_err": 2.083
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.089,
+              "final_rot_err": 1.433
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.292,
               "final_rot_err": 0.884
             },
+            "SDFSim": {
+              "final_trans_err": 8.417,
+              "final_rot_err": 2.423
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.996,
+              "final_rot_err": 1.453
+            },
             "TrajSim240step": {
               "final_trans_err": 1.151,
               "final_rot_err": 1.89
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.466,
-              "final_rot_err": 1.516
             }
           }
         },
@@ -6578,69 +6578,69 @@
           "episode_index": 81,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 4.73,
-              "final_rot_err": 2.621
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.584,
-              "final_rot_err": 1.535
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.617,
-              "final_rot_err": 1.452
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.257,
-              "final_rot_err": 2.043
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.004,
-              "final_rot_err": 1.706
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.35,
-              "final_rot_err": 1.662
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.85,
-              "final_rot_err": 1.706
-            },
-            "TrajSim": {
-              "final_trans_err": 2.004,
-              "final_rot_err": 1.706
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.719,
+              "final_rot_err": 1.381
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 2.448,
               "final_rot_err": 1.905
             },
-            "FIGNet*": {
-              "final_trans_err": 4.295,
-              "final_rot_err": 1.67
-            },
             "TrajSim1step": {
               "final_trans_err": 3.799,
               "final_rot_err": 1.634
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.994,
-              "final_rot_err": 1.794
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.728,
               "final_rot_err": 1.432
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.35,
+              "final_rot_err": 1.662
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.295,
+              "final_rot_err": 1.67
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.994,
+              "final_rot_err": 1.794
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.257,
+              "final_rot_err": 2.043
+            },
+            "TrajSim": {
+              "final_trans_err": 2.004,
+              "final_rot_err": 1.706
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.584,
+              "final_rot_err": 1.535
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.85,
+              "final_rot_err": 1.706
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.617,
+              "final_rot_err": 1.452
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.829,
               "final_rot_err": 1.847
             },
+            "SDFSim": {
+              "final_trans_err": 4.73,
+              "final_rot_err": 2.621
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.004,
+              "final_rot_err": 1.706
+            },
             "TrajSim240step": {
               "final_trans_err": 2.378,
               "final_rot_err": 1.707
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.719,
-              "final_rot_err": 1.381
             }
           }
         },
@@ -6648,69 +6648,69 @@
           "episode_index": 83,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 7.044,
-              "final_rot_err": 2.214
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 4.032,
-              "final_rot_err": 2.118
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 3.522,
-              "final_rot_err": 1.964
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.725,
-              "final_rot_err": 2.059
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.645,
-              "final_rot_err": 1.967
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 3.337,
-              "final_rot_err": 2.195
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.404,
-              "final_rot_err": 2.321
-            },
-            "TrajSim": {
-              "final_trans_err": 2.645,
-              "final_rot_err": 1.967
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.847,
+              "final_rot_err": 1.54
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 46.281,
               "final_rot_err": 2.211
             },
-            "FIGNet*": {
-              "final_trans_err": 4.804,
-              "final_rot_err": 2.501
-            },
             "TrajSim1step": {
               "final_trans_err": 3.184,
               "final_rot_err": 2.051
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.629,
-              "final_rot_err": 1.862
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 10.89,
               "final_rot_err": 2.06
             },
+            "TrajSimEnc": {
+              "final_trans_err": 3.337,
+              "final_rot_err": 2.195
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.804,
+              "final_rot_err": 2.501
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.629,
+              "final_rot_err": 1.862
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.725,
+              "final_rot_err": 2.059
+            },
+            "TrajSim": {
+              "final_trans_err": 2.645,
+              "final_rot_err": 1.967
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 4.032,
+              "final_rot_err": 2.118
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.404,
+              "final_rot_err": 2.321
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 3.522,
+              "final_rot_err": 1.964
+            },
             "TrajSimNoPF": {
               "final_trans_err": 3.104,
               "final_rot_err": 2.186
             },
+            "SDFSim": {
+              "final_trans_err": 7.044,
+              "final_rot_err": 2.214
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.645,
+              "final_rot_err": 1.967
+            },
             "TrajSim240step": {
               "final_trans_err": 3.386,
               "final_rot_err": 2.232
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.847,
-              "final_rot_err": 1.54
             }
           }
         },
@@ -6718,69 +6718,69 @@
           "episode_index": 84,
           "num_objects": 9,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 6.95,
-              "final_rot_err": 2.006
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.506,
-              "final_rot_err": 1.918
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 2.247,
-              "final_rot_err": 2.098
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.261,
-              "final_rot_err": 2.015
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.897,
-              "final_rot_err": 1.963
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.766,
-              "final_rot_err": 1.926
-            },
-            "TrajSim5step": {
-              "final_trans_err": 2.057,
-              "final_rot_err": 1.436
-            },
-            "TrajSim": {
-              "final_trans_err": 1.897,
-              "final_rot_err": 1.963
+            "MuJoCo (2ms)": {
+              "final_trans_err": 1.584,
+              "final_rot_err": 1.544
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 6.803,
               "final_rot_err": 1.981
             },
-            "FIGNet*": {
-              "final_trans_err": 6.397,
-              "final_rot_err": 2.051
-            },
             "TrajSim1step": {
               "final_trans_err": 2.127,
               "final_rot_err": 2.357
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.226,
-              "final_rot_err": 2.083
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.91,
               "final_rot_err": 2.072
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.766,
+              "final_rot_err": 1.926
+            },
+            "FIGNet*": {
+              "final_trans_err": 6.397,
+              "final_rot_err": 2.051
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.226,
+              "final_rot_err": 2.083
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.261,
+              "final_rot_err": 2.015
+            },
+            "TrajSim": {
+              "final_trans_err": 1.897,
+              "final_rot_err": 1.963
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.506,
+              "final_rot_err": 1.918
+            },
+            "TrajSim5step": {
+              "final_trans_err": 2.057,
+              "final_rot_err": 1.436
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 2.247,
+              "final_rot_err": 2.098
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.055,
               "final_rot_err": 1.816
             },
+            "SDFSim": {
+              "final_trans_err": 6.95,
+              "final_rot_err": 2.006
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.897,
+              "final_rot_err": 1.963
+            },
             "TrajSim240step": {
               "final_trans_err": 1.906,
               "final_rot_err": 2.324
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 1.584,
-              "final_rot_err": 1.544
             }
           }
         },
@@ -6788,69 +6788,69 @@
           "episode_index": 86,
           "num_objects": 8,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 6.461,
-              "final_rot_err": 2.133
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 2.943,
-              "final_rot_err": 2.66
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 3.061,
-              "final_rot_err": 2.584
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.451,
-              "final_rot_err": 2.205
-            },
-            "TrajSim48step": {
-              "final_trans_err": 2.561,
-              "final_rot_err": 1.913
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.598,
-              "final_rot_err": 2.321
-            },
-            "TrajSim5step": {
-              "final_trans_err": 3.021,
-              "final_rot_err": 2.284
-            },
-            "TrajSim": {
-              "final_trans_err": 2.561,
-              "final_rot_err": 1.913
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.79,
+              "final_rot_err": 1.125
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 6.092,
               "final_rot_err": 1.89
             },
-            "FIGNet*": {
-              "final_trans_err": 4.971,
-              "final_rot_err": 1.874
-            },
             "TrajSim1step": {
               "final_trans_err": 2.406,
               "final_rot_err": 1.658
-            },
-            "TrajSim24step": {
-              "final_trans_err": 2.314,
-              "final_rot_err": 2.326
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 3.833,
               "final_rot_err": 1.535
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.598,
+              "final_rot_err": 2.321
+            },
+            "FIGNet*": {
+              "final_trans_err": 4.971,
+              "final_rot_err": 1.874
+            },
+            "TrajSim24step": {
+              "final_trans_err": 2.314,
+              "final_rot_err": 2.326
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.451,
+              "final_rot_err": 2.205
+            },
+            "TrajSim": {
+              "final_trans_err": 2.561,
+              "final_rot_err": 1.913
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 2.943,
+              "final_rot_err": 2.66
+            },
+            "TrajSim5step": {
+              "final_trans_err": 3.021,
+              "final_rot_err": 2.284
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 3.061,
+              "final_rot_err": 2.584
+            },
             "TrajSimNoPF": {
               "final_trans_err": 2.624,
               "final_rot_err": 2.438
             },
+            "SDFSim": {
+              "final_trans_err": 6.461,
+              "final_rot_err": 2.133
+            },
+            "TrajSim48step": {
+              "final_trans_err": 2.561,
+              "final_rot_err": 1.913
+            },
             "TrajSim240step": {
               "final_trans_err": 2.792,
               "final_rot_err": 2.076
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.79,
-              "final_rot_err": 1.125
             }
           }
         },
@@ -6858,69 +6858,69 @@
           "episode_index": 91,
           "num_objects": 9,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 4.99,
-              "final_rot_err": 2.225
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.636,
-              "final_rot_err": 2.138
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.893,
-              "final_rot_err": 2.12
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.447,
-              "final_rot_err": 1.467
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.633,
-              "final_rot_err": 1.975
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.462,
-              "final_rot_err": 2.187
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.661,
-              "final_rot_err": 1.899
-            },
-            "TrajSim": {
-              "final_trans_err": 1.633,
-              "final_rot_err": 1.975
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.853,
+              "final_rot_err": 1.393
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 6.139,
               "final_rot_err": 1.524
             },
-            "FIGNet*": {
-              "final_trans_err": 5.175,
-              "final_rot_err": 1.955
-            },
             "TrajSim1step": {
               "final_trans_err": 2.076,
               "final_rot_err": 1.527
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.864,
-              "final_rot_err": 1.688
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.04,
               "final_rot_err": 1.783
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.462,
+              "final_rot_err": 2.187
+            },
+            "FIGNet*": {
+              "final_trans_err": 5.175,
+              "final_rot_err": 1.955
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.864,
+              "final_rot_err": 1.688
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.447,
+              "final_rot_err": 1.467
+            },
+            "TrajSim": {
+              "final_trans_err": 1.633,
+              "final_rot_err": 1.975
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.636,
+              "final_rot_err": 2.138
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.661,
+              "final_rot_err": 1.899
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.893,
+              "final_rot_err": 2.12
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.639,
               "final_rot_err": 2.101
             },
+            "SDFSim": {
+              "final_trans_err": 4.99,
+              "final_rot_err": 2.225
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.633,
+              "final_rot_err": 1.975
+            },
             "TrajSim240step": {
               "final_trans_err": 2.145,
               "final_rot_err": 1.822
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.853,
-              "final_rot_err": 1.393
             }
           }
         },
@@ -6928,69 +6928,69 @@
           "episode_index": 94,
           "num_objects": 6,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 6.254,
-              "final_rot_err": 2.638
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.97,
-              "final_rot_err": 1.603
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.785,
-              "final_rot_err": 1.771
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 1.225,
-              "final_rot_err": 1.036
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.312,
-              "final_rot_err": 1.693
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.612,
-              "final_rot_err": 1.885
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.213,
-              "final_rot_err": 1.566
-            },
-            "TrajSim": {
-              "final_trans_err": 1.312,
-              "final_rot_err": 1.693
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.862,
+              "final_rot_err": 0.69
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 4.048,
               "final_rot_err": 1.505
             },
-            "FIGNet*": {
-              "final_trans_err": 2.739,
-              "final_rot_err": 1.54
-            },
             "TrajSim1step": {
               "final_trans_err": 2.115,
               "final_rot_err": 1.686
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.879,
-              "final_rot_err": 1.618
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.37,
               "final_rot_err": 1.108
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.612,
+              "final_rot_err": 1.885
+            },
+            "FIGNet*": {
+              "final_trans_err": 2.739,
+              "final_rot_err": 1.54
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.879,
+              "final_rot_err": 1.618
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 1.225,
+              "final_rot_err": 1.036
+            },
+            "TrajSim": {
+              "final_trans_err": 1.312,
+              "final_rot_err": 1.693
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.97,
+              "final_rot_err": 1.603
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.213,
+              "final_rot_err": 1.566
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.785,
+              "final_rot_err": 1.771
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.188,
               "final_rot_err": 1.648
             },
+            "SDFSim": {
+              "final_trans_err": 6.254,
+              "final_rot_err": 2.638
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.312,
+              "final_rot_err": 1.693
+            },
             "TrajSim240step": {
               "final_trans_err": 1.743,
               "final_rot_err": 1.821
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.862,
-              "final_rot_err": 0.69
             }
           }
         },
@@ -6998,69 +6998,69 @@
           "episode_index": 97,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 3.608,
-              "final_rot_err": 2.371
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.38,
-              "final_rot_err": 1.396
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.776,
-              "final_rot_err": 1.857
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.898,
-              "final_rot_err": 0.73
-            },
-            "TrajSim48step": {
-              "final_trans_err": 1.109,
-              "final_rot_err": 1.542
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 2.212,
-              "final_rot_err": 1.855
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.922,
-              "final_rot_err": 1.779
-            },
-            "TrajSim": {
-              "final_trans_err": 1.109,
-              "final_rot_err": 1.542
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.591,
+              "final_rot_err": 0.996
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.705,
               "final_rot_err": 0.848
             },
-            "FIGNet*": {
-              "final_trans_err": 2.807,
-              "final_rot_err": 1.322
-            },
             "TrajSim1step": {
               "final_trans_err": 4.594,
               "final_rot_err": 2.107
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.417,
-              "final_rot_err": 1.551
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.781,
               "final_rot_err": 0.815
             },
+            "TrajSimEnc": {
+              "final_trans_err": 2.212,
+              "final_rot_err": 1.855
+            },
+            "FIGNet*": {
+              "final_trans_err": 2.807,
+              "final_rot_err": 1.322
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.417,
+              "final_rot_err": 1.551
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.898,
+              "final_rot_err": 0.73
+            },
+            "TrajSim": {
+              "final_trans_err": 1.109,
+              "final_rot_err": 1.542
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.38,
+              "final_rot_err": 1.396
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.922,
+              "final_rot_err": 1.779
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.776,
+              "final_rot_err": 1.857
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.099,
               "final_rot_err": 1.65
             },
+            "SDFSim": {
+              "final_trans_err": 3.608,
+              "final_rot_err": 2.371
+            },
+            "TrajSim48step": {
+              "final_trans_err": 1.109,
+              "final_rot_err": 1.542
+            },
             "TrajSim240step": {
               "final_trans_err": 1.84,
               "final_rot_err": 1.845
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.591,
-              "final_rot_err": 0.996
             }
           }
         }
@@ -9586,69 +9586,69 @@
           "episode_index": 1,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 2.944,
-              "final_rot_err": 1.897
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.4,
-              "final_rot_err": 0.939
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.717,
-              "final_rot_err": 0.891
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.317,
-              "final_rot_err": 0.539
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.487,
-              "final_rot_err": 1.045
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.928,
-              "final_rot_err": 1.232
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.439,
-              "final_rot_err": 1.285
-            },
-            "TrajSim": {
-              "final_trans_err": 0.487,
-              "final_rot_err": 1.045
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.3,
+              "final_rot_err": 0.4
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 0.526,
               "final_rot_err": 1.281
             },
-            "FIGNet*": {
-              "final_trans_err": 1.195,
-              "final_rot_err": 1.284
-            },
             "TrajSim1step": {
               "final_trans_err": 0.863,
               "final_rot_err": 1.454
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.557,
-              "final_rot_err": 0.706
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.235,
               "final_rot_err": 0.416
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.928,
+              "final_rot_err": 1.232
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.195,
+              "final_rot_err": 1.284
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.557,
+              "final_rot_err": 0.706
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.317,
+              "final_rot_err": 0.539
+            },
+            "TrajSim": {
+              "final_trans_err": 0.487,
+              "final_rot_err": 1.045
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.4,
+              "final_rot_err": 0.939
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.439,
+              "final_rot_err": 1.285
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.717,
+              "final_rot_err": 0.891
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.667,
               "final_rot_err": 1.027
             },
+            "SDFSim": {
+              "final_trans_err": 2.944,
+              "final_rot_err": 1.897
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.487,
+              "final_rot_err": 1.045
+            },
             "TrajSim240step": {
               "final_trans_err": 0.668,
               "final_rot_err": 0.932
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.3,
-              "final_rot_err": 0.4
             }
           }
         },
@@ -9656,69 +9656,69 @@
           "episode_index": 2,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 8.316,
-              "final_rot_err": 1.985
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.049,
-              "final_rot_err": 0.04
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.088,
-              "final_rot_err": 0.049
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.026,
-              "final_rot_err": 0.041
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.053,
-              "final_rot_err": 0.032
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.033,
-              "final_rot_err": 0.039
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.027,
-              "final_rot_err": 0.047
-            },
-            "TrajSim": {
-              "final_trans_err": 0.053,
-              "final_rot_err": 0.032
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.008,
+              "final_rot_err": 0.009
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 2.592,
               "final_rot_err": 0.877
             },
-            "FIGNet*": {
-              "final_trans_err": 0.064,
-              "final_rot_err": 0.042
-            },
             "TrajSim1step": {
               "final_trans_err": 0.008,
               "final_rot_err": 0.032
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.036,
-              "final_rot_err": 0.036
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.053,
               "final_rot_err": 0.16
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.033,
+              "final_rot_err": 0.039
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.064,
+              "final_rot_err": 0.042
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.036,
+              "final_rot_err": 0.036
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.026,
+              "final_rot_err": 0.041
+            },
+            "TrajSim": {
+              "final_trans_err": 0.053,
+              "final_rot_err": 0.032
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.049,
+              "final_rot_err": 0.04
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.027,
+              "final_rot_err": 0.047
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.088,
+              "final_rot_err": 0.049
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.033,
               "final_rot_err": 0.037
             },
+            "SDFSim": {
+              "final_trans_err": 8.316,
+              "final_rot_err": 1.985
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.053,
+              "final_rot_err": 0.032
+            },
             "TrajSim240step": {
               "final_trans_err": 0.077,
               "final_rot_err": 0.037
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.008,
-              "final_rot_err": 0.009
             }
           }
         },
@@ -9726,69 +9726,69 @@
           "episode_index": 4,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 2.316,
-              "final_rot_err": 1.21
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.0
             },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.058,
-              "final_rot_err": 0.01
+            "MuJoCo (5ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.0
             },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.015,
+            "TrajSim1step": {
+              "final_trans_err": 0.028,
+              "final_rot_err": 0.008
+            },
+            "MuJoCo (4ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.0
+            },
+            "TrajSimEnc": {
+              "final_trans_err": 0.114,
+              "final_rot_err": 0.026
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.622,
+              "final_rot_err": 0.813
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.007,
               "final_rot_err": 0.0
             },
             "MuJoCo (3ms)": {
               "final_trans_err": 0.0,
               "final_rot_err": 0.0
             },
-            "TrajSim48step": {
+            "TrajSim": {
               "final_trans_err": 0.027,
               "final_rot_err": 0.003
             },
-            "TrajSimEnc": {
-              "final_trans_err": 0.114,
-              "final_rot_err": 0.026
+            "TrajSimNoTD": {
+              "final_trans_err": 0.058,
+              "final_rot_err": 0.01
             },
             "TrajSim5step": {
               "final_trans_err": 0.018,
               "final_rot_err": 0.003
             },
-            "TrajSim": {
-              "final_trans_err": 0.027,
-              "final_rot_err": 0.003
-            },
-            "MuJoCo (5ms)": {
-              "final_trans_err": 0.0,
-              "final_rot_err": 0.0
-            },
-            "FIGNet*": {
-              "final_trans_err": 0.622,
-              "final_rot_err": 0.813
-            },
-            "TrajSim1step": {
-              "final_trans_err": 0.028,
-              "final_rot_err": 0.008
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.007,
-              "final_rot_err": 0.0
-            },
-            "MuJoCo (4ms)": {
-              "final_trans_err": 0.0,
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.015,
               "final_rot_err": 0.0
             },
             "TrajSimNoPF": {
               "final_trans_err": 0.128,
               "final_rot_err": 0.043
             },
+            "SDFSim": {
+              "final_trans_err": 2.316,
+              "final_rot_err": 1.21
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.027,
+              "final_rot_err": 0.003
+            },
             "TrajSim240step": {
               "final_trans_err": 0.394,
               "final_rot_err": 0.693
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.0,
-              "final_rot_err": 0.0
             }
           }
         },
@@ -9796,69 +9796,69 @@
           "episode_index": 5,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 11.198,
-              "final_rot_err": 2.058
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.054,
-              "final_rot_err": 0.07
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.092,
-              "final_rot_err": 0.187
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.019,
-              "final_rot_err": 0.053
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.083,
-              "final_rot_err": 0.199
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.114,
-              "final_rot_err": 0.174
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.086,
-              "final_rot_err": 0.194
-            },
-            "TrajSim": {
-              "final_trans_err": 0.083,
-              "final_rot_err": 0.199
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.018,
+              "final_rot_err": 0.043
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 6.504,
               "final_rot_err": 0.902
             },
-            "FIGNet*": {
-              "final_trans_err": 0.406,
-              "final_rot_err": 0.451
-            },
             "TrajSim1step": {
               "final_trans_err": 0.121,
               "final_rot_err": 0.244
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.06,
-              "final_rot_err": 0.118
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.607,
               "final_rot_err": 0.532
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.114,
+              "final_rot_err": 0.174
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.406,
+              "final_rot_err": 0.451
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.06,
+              "final_rot_err": 0.118
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.019,
+              "final_rot_err": 0.053
+            },
+            "TrajSim": {
+              "final_trans_err": 0.083,
+              "final_rot_err": 0.199
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.054,
+              "final_rot_err": 0.07
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.086,
+              "final_rot_err": 0.194
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.092,
+              "final_rot_err": 0.187
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.133,
               "final_rot_err": 0.239
             },
+            "SDFSim": {
+              "final_trans_err": 11.198,
+              "final_rot_err": 2.058
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.083,
+              "final_rot_err": 0.199
+            },
             "TrajSim240step": {
               "final_trans_err": 0.053,
               "final_rot_err": 0.149
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.018,
-              "final_rot_err": 0.043
             }
           }
         },
@@ -9866,69 +9866,69 @@
           "episode_index": 9,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 8.722,
-              "final_rot_err": 2.523
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.325,
-              "final_rot_err": 0.125
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.412,
-              "final_rot_err": 0.489
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.429,
-              "final_rot_err": 0.611
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.372,
-              "final_rot_err": 0.486
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.847,
-              "final_rot_err": 0.943
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.48,
-              "final_rot_err": 0.275
-            },
-            "TrajSim": {
-              "final_trans_err": 0.372,
-              "final_rot_err": 0.486
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.279,
+              "final_rot_err": 0.655
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 32.265,
               "final_rot_err": 1.617
             },
-            "FIGNet*": {
-              "final_trans_err": 0.667,
-              "final_rot_err": 0.777
-            },
             "TrajSim1step": {
               "final_trans_err": 0.486,
               "final_rot_err": 0.903
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.526,
-              "final_rot_err": 0.793
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.716,
               "final_rot_err": 0.748
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.847,
+              "final_rot_err": 0.943
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.667,
+              "final_rot_err": 0.777
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.526,
+              "final_rot_err": 0.793
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.429,
+              "final_rot_err": 0.611
+            },
+            "TrajSim": {
+              "final_trans_err": 0.372,
+              "final_rot_err": 0.486
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.325,
+              "final_rot_err": 0.125
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.48,
+              "final_rot_err": 0.275
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.412,
+              "final_rot_err": 0.489
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.394,
               "final_rot_err": 0.493
             },
+            "SDFSim": {
+              "final_trans_err": 8.722,
+              "final_rot_err": 2.523
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.372,
+              "final_rot_err": 0.486
+            },
             "TrajSim240step": {
               "final_trans_err": 0.444,
               "final_rot_err": 0.491
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.279,
-              "final_rot_err": 0.655
             }
           }
         },
@@ -9936,69 +9936,69 @@
           "episode_index": 33,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 8.778,
-              "final_rot_err": 2.326
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.842,
-              "final_rot_err": 1.01
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.747,
-              "final_rot_err": 1.034
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.537,
-              "final_rot_err": 0.67
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.953,
-              "final_rot_err": 1.154
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.34,
-              "final_rot_err": 1.395
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.78,
-              "final_rot_err": 0.94
-            },
-            "TrajSim": {
-              "final_trans_err": 0.953,
-              "final_rot_err": 1.154
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.255,
+              "final_rot_err": 0.454
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 4.671,
               "final_rot_err": 1.547
             },
-            "FIGNet*": {
-              "final_trans_err": 1.325,
-              "final_rot_err": 0.591
-            },
             "TrajSim1step": {
               "final_trans_err": 0.844,
               "final_rot_err": 1.022
-            },
-            "TrajSim24step": {
-              "final_trans_err": 1.272,
-              "final_rot_err": 1.1
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 4.122,
               "final_rot_err": 0.481
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.34,
+              "final_rot_err": 1.395
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.325,
+              "final_rot_err": 0.591
+            },
+            "TrajSim24step": {
+              "final_trans_err": 1.272,
+              "final_rot_err": 1.1
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.537,
+              "final_rot_err": 0.67
+            },
+            "TrajSim": {
+              "final_trans_err": 0.953,
+              "final_rot_err": 1.154
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.842,
+              "final_rot_err": 1.01
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.78,
+              "final_rot_err": 0.94
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.747,
+              "final_rot_err": 1.034
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.88,
               "final_rot_err": 1.194
             },
+            "SDFSim": {
+              "final_trans_err": 8.778,
+              "final_rot_err": 2.326
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.953,
+              "final_rot_err": 1.154
+            },
             "TrajSim240step": {
               "final_trans_err": 1.142,
               "final_rot_err": 0.705
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.255,
-              "final_rot_err": 0.454
             }
           }
         },
@@ -10006,69 +10006,69 @@
           "episode_index": 35,
           "num_objects": 5,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 6.866,
-              "final_rot_err": 1.683
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 1.513,
-              "final_rot_err": 1.488
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 1.385,
-              "final_rot_err": 1.404
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.519,
-              "final_rot_err": 0.652
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.567,
-              "final_rot_err": 0.924
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.005,
-              "final_rot_err": 1.552
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.959,
-              "final_rot_err": 1.524
-            },
-            "TrajSim": {
-              "final_trans_err": 0.567,
-              "final_rot_err": 0.924
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.366,
+              "final_rot_err": 0.769
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 1.294,
               "final_rot_err": 1.665
             },
-            "FIGNet*": {
-              "final_trans_err": 1.14,
-              "final_rot_err": 1.243
-            },
             "TrajSim1step": {
               "final_trans_err": 2.274,
               "final_rot_err": 1.591
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.733,
-              "final_rot_err": 0.961
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.114,
               "final_rot_err": 0.978
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.005,
+              "final_rot_err": 1.552
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.14,
+              "final_rot_err": 1.243
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.733,
+              "final_rot_err": 0.961
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.519,
+              "final_rot_err": 0.652
+            },
+            "TrajSim": {
+              "final_trans_err": 0.567,
+              "final_rot_err": 0.924
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 1.513,
+              "final_rot_err": 1.488
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.959,
+              "final_rot_err": 1.524
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 1.385,
+              "final_rot_err": 1.404
+            },
             "TrajSimNoPF": {
               "final_trans_err": 1.339,
               "final_rot_err": 1.466
             },
+            "SDFSim": {
+              "final_trans_err": 6.866,
+              "final_rot_err": 1.683
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.567,
+              "final_rot_err": 0.924
+            },
             "TrajSim240step": {
               "final_trans_err": 1.291,
               "final_rot_err": 1.055
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.366,
-              "final_rot_err": 0.769
             }
           }
         },
@@ -10076,69 +10076,69 @@
           "episode_index": 37,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 21.89,
-              "final_rot_err": 1.936
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.688,
-              "final_rot_err": 1.421
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.625,
-              "final_rot_err": 0.911
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.208,
-              "final_rot_err": 0.728
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.814,
-              "final_rot_err": 0.835
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.464,
-              "final_rot_err": 0.371
-            },
-            "TrajSim5step": {
-              "final_trans_err": 1.107,
-              "final_rot_err": 1.416
-            },
-            "TrajSim": {
-              "final_trans_err": 0.814,
-              "final_rot_err": 0.835
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.401,
+              "final_rot_err": 0.69
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 0.623,
               "final_rot_err": 0.335
             },
-            "FIGNet*": {
-              "final_trans_err": 1.214,
-              "final_rot_err": 1.255
-            },
             "TrajSim1step": {
               "final_trans_err": 0.566,
               "final_rot_err": 0.486
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.671,
-              "final_rot_err": 1.049
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.548,
               "final_rot_err": 0.902
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.464,
+              "final_rot_err": 0.371
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.214,
+              "final_rot_err": 1.255
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.671,
+              "final_rot_err": 1.049
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.208,
+              "final_rot_err": 0.728
+            },
+            "TrajSim": {
+              "final_trans_err": 0.814,
+              "final_rot_err": 0.835
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.688,
+              "final_rot_err": 1.421
+            },
+            "TrajSim5step": {
+              "final_trans_err": 1.107,
+              "final_rot_err": 1.416
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.625,
+              "final_rot_err": 0.911
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.869,
               "final_rot_err": 1.471
             },
+            "SDFSim": {
+              "final_trans_err": 21.89,
+              "final_rot_err": 1.936
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.814,
+              "final_rot_err": 0.835
+            },
             "TrajSim240step": {
               "final_trans_err": 0.676,
               "final_rot_err": 0.49
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.401,
-              "final_rot_err": 0.69
             }
           }
         },
@@ -10146,69 +10146,69 @@
           "episode_index": 46,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 7.303,
-              "final_rot_err": 1.257
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.096,
-              "final_rot_err": 0.04
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.035,
-              "final_rot_err": 0.037
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.026,
-              "final_rot_err": 0.049
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.086,
-              "final_rot_err": 0.041
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.063,
-              "final_rot_err": 0.056
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.025,
-              "final_rot_err": 0.033
-            },
-            "TrajSim": {
-              "final_trans_err": 0.086,
-              "final_rot_err": 0.041
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.005,
+              "final_rot_err": 0.008
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 1.011,
               "final_rot_err": 0.781
             },
-            "FIGNet*": {
-              "final_trans_err": 0.496,
-              "final_rot_err": 0.568
-            },
             "TrajSim1step": {
               "final_trans_err": 0.198,
               "final_rot_err": 0.313
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.035,
-              "final_rot_err": 0.051
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.563,
               "final_rot_err": 0.494
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.063,
+              "final_rot_err": 0.056
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.496,
+              "final_rot_err": 0.568
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.035,
+              "final_rot_err": 0.051
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.026,
+              "final_rot_err": 0.049
+            },
+            "TrajSim": {
+              "final_trans_err": 0.086,
+              "final_rot_err": 0.041
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.096,
+              "final_rot_err": 0.04
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.025,
+              "final_rot_err": 0.033
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.035,
+              "final_rot_err": 0.037
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.096,
               "final_rot_err": 0.024
             },
+            "SDFSim": {
+              "final_trans_err": 7.303,
+              "final_rot_err": 1.257
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.086,
+              "final_rot_err": 0.041
+            },
             "TrajSim240step": {
               "final_trans_err": 0.103,
               "final_rot_err": 0.032
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.005,
-              "final_rot_err": 0.008
             }
           }
         },
@@ -10216,69 +10216,69 @@
           "episode_index": 50,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 4.521,
-              "final_rot_err": 0.578
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.704,
-              "final_rot_err": 0.123
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.181,
-              "final_rot_err": 0.046
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.108,
-              "final_rot_err": 0.087
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.079,
-              "final_rot_err": 0.036
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.132,
-              "final_rot_err": 0.056
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.073,
-              "final_rot_err": 0.017
-            },
-            "TrajSim": {
-              "final_trans_err": 0.079,
-              "final_rot_err": 0.036
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.002,
+              "final_rot_err": 0.002
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 32.714,
               "final_rot_err": 2.048
             },
-            "FIGNet*": {
-              "final_trans_err": 0.168,
-              "final_rot_err": 0.026
-            },
             "TrajSim1step": {
               "final_trans_err": 0.974,
               "final_rot_err": 0.58
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.367,
-              "final_rot_err": 0.094
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 1.614,
               "final_rot_err": 0.885
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.132,
+              "final_rot_err": 0.056
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.168,
+              "final_rot_err": 0.026
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.367,
+              "final_rot_err": 0.094
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.108,
+              "final_rot_err": 0.087
+            },
+            "TrajSim": {
+              "final_trans_err": 0.079,
+              "final_rot_err": 0.036
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.704,
+              "final_rot_err": 0.123
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.073,
+              "final_rot_err": 0.017
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.181,
+              "final_rot_err": 0.046
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.116,
               "final_rot_err": 0.07
             },
+            "SDFSim": {
+              "final_trans_err": 4.521,
+              "final_rot_err": 0.578
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.079,
+              "final_rot_err": 0.036
+            },
             "TrajSim240step": {
               "final_trans_err": 0.09,
               "final_rot_err": 0.011
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.002,
-              "final_rot_err": 0.002
             }
           }
         },
@@ -10286,69 +10286,69 @@
           "episode_index": 52,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 10.021,
-              "final_rot_err": 0.775
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.089,
-              "final_rot_err": 0.038
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.098,
-              "final_rot_err": 0.07
-            },
-            "MuJoCo (3ms)": {
+            "MuJoCo (2ms)": {
               "final_trans_err": 0.0,
               "final_rot_err": 0.001
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.042,
-              "final_rot_err": 0.01
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.024,
-              "final_rot_err": 0.029
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.014,
-              "final_rot_err": 0.036
-            },
-            "TrajSim": {
-              "final_trans_err": 0.042,
-              "final_rot_err": 0.01
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 0.002,
               "final_rot_err": 0.003
             },
-            "FIGNet*": {
-              "final_trans_err": 0.159,
-              "final_rot_err": 0.069
-            },
             "TrajSim1step": {
               "final_trans_err": 0.033,
               "final_rot_err": 0.025
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.03,
-              "final_rot_err": 0.026
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.001,
               "final_rot_err": 0.003
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.024,
+              "final_rot_err": 0.029
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.159,
+              "final_rot_err": 0.069
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.03,
+              "final_rot_err": 0.026
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.001
+            },
+            "TrajSim": {
+              "final_trans_err": 0.042,
+              "final_rot_err": 0.01
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.089,
+              "final_rot_err": 0.038
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.014,
+              "final_rot_err": 0.036
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.098,
+              "final_rot_err": 0.07
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.063,
               "final_rot_err": 0.054
             },
+            "SDFSim": {
+              "final_trans_err": 10.021,
+              "final_rot_err": 0.775
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.042,
+              "final_rot_err": 0.01
+            },
             "TrajSim240step": {
               "final_trans_err": 0.051,
               "final_rot_err": 0.047
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.0,
-              "final_rot_err": 0.001
             }
           }
         },
@@ -10356,69 +10356,69 @@
           "episode_index": 59,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 7.933,
-              "final_rot_err": 0.758
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.12,
-              "final_rot_err": 0.447
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.259,
-              "final_rot_err": 0.84
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.024,
-              "final_rot_err": 0.096
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.091,
-              "final_rot_err": 0.288
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.166,
-              "final_rot_err": 0.403
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.233,
-              "final_rot_err": 0.664
-            },
-            "TrajSim": {
-              "final_trans_err": 0.091,
-              "final_rot_err": 0.288
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.011,
+              "final_rot_err": 0.038
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 3.071,
               "final_rot_err": 2.003
             },
-            "FIGNet*": {
-              "final_trans_err": 0.113,
-              "final_rot_err": 0.331
-            },
             "TrajSim1step": {
               "final_trans_err": 0.234,
               "final_rot_err": 0.738
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.196,
-              "final_rot_err": 0.434
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.108,
               "final_rot_err": 0.232
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.166,
+              "final_rot_err": 0.403
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.113,
+              "final_rot_err": 0.331
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.196,
+              "final_rot_err": 0.434
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.024,
+              "final_rot_err": 0.096
+            },
+            "TrajSim": {
+              "final_trans_err": 0.091,
+              "final_rot_err": 0.288
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.12,
+              "final_rot_err": 0.447
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.233,
+              "final_rot_err": 0.664
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.259,
+              "final_rot_err": 0.84
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.33,
               "final_rot_err": 0.882
             },
+            "SDFSim": {
+              "final_trans_err": 7.933,
+              "final_rot_err": 0.758
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.091,
+              "final_rot_err": 0.288
+            },
             "TrajSim240step": {
               "final_trans_err": 0.269,
               "final_rot_err": 0.332
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.011,
-              "final_rot_err": 0.038
             }
           }
         },
@@ -10426,69 +10426,69 @@
           "episode_index": 66,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 6.379,
-              "final_rot_err": 1.049
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.034,
-              "final_rot_err": 0.003
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.015,
-              "final_rot_err": 0.002
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.026,
-              "final_rot_err": 0.009
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.039,
-              "final_rot_err": 0.004
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.052,
-              "final_rot_err": 0.005
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.014,
-              "final_rot_err": 0.002
-            },
-            "TrajSim": {
-              "final_trans_err": 0.039,
-              "final_rot_err": 0.004
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.023,
+              "final_rot_err": 0.008
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 1.363,
               "final_rot_err": 1.067
             },
-            "FIGNet*": {
-              "final_trans_err": 0.173,
-              "final_rot_err": 0.045
-            },
             "TrajSim1step": {
               "final_trans_err": 0.008,
-              "final_rot_err": 0.002
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.018,
               "final_rot_err": 0.002
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 0.097,
               "final_rot_err": 0.033
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.052,
+              "final_rot_err": 0.005
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.173,
+              "final_rot_err": 0.045
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.018,
+              "final_rot_err": 0.002
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.026,
+              "final_rot_err": 0.009
+            },
+            "TrajSim": {
+              "final_trans_err": 0.039,
+              "final_rot_err": 0.004
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.034,
+              "final_rot_err": 0.003
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.014,
+              "final_rot_err": 0.002
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.015,
+              "final_rot_err": 0.002
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.016,
               "final_rot_err": 0.003
             },
+            "SDFSim": {
+              "final_trans_err": 6.379,
+              "final_rot_err": 1.049
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.039,
+              "final_rot_err": 0.004
+            },
             "TrajSim240step": {
               "final_trans_err": 0.037,
               "final_rot_err": 0.002
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.023,
-              "final_rot_err": 0.008
             }
           }
         },
@@ -10496,69 +10496,69 @@
           "episode_index": 67,
           "num_objects": 4,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 19.161,
-              "final_rot_err": 1.572
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.478,
-              "final_rot_err": 1.074
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.558,
-              "final_rot_err": 0.937
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 3.612,
-              "final_rot_err": 1.189
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.534,
-              "final_rot_err": 0.899
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 1.529,
-              "final_rot_err": 2.025
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.902,
-              "final_rot_err": 1.649
-            },
-            "TrajSim": {
-              "final_trans_err": 0.534,
-              "final_rot_err": 0.899
+            "MuJoCo (2ms)": {
+              "final_trans_err": 2.724,
+              "final_rot_err": 0.773
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 16.595,
               "final_rot_err": 1.266
             },
-            "FIGNet*": {
-              "final_trans_err": 0.719,
-              "final_rot_err": 1.432
-            },
             "TrajSim1step": {
               "final_trans_err": 0.847,
               "final_rot_err": 0.608
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.664,
-              "final_rot_err": 1.015
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 5.986,
               "final_rot_err": 2.018
             },
+            "TrajSimEnc": {
+              "final_trans_err": 1.529,
+              "final_rot_err": 2.025
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.719,
+              "final_rot_err": 1.432
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.664,
+              "final_rot_err": 1.015
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 3.612,
+              "final_rot_err": 1.189
+            },
+            "TrajSim": {
+              "final_trans_err": 0.534,
+              "final_rot_err": 0.899
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.478,
+              "final_rot_err": 1.074
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.902,
+              "final_rot_err": 1.649
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.558,
+              "final_rot_err": 0.937
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.75,
               "final_rot_err": 0.621
             },
+            "SDFSim": {
+              "final_trans_err": 19.161,
+              "final_rot_err": 1.572
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.534,
+              "final_rot_err": 0.899
+            },
             "TrajSim240step": {
               "final_trans_err": 0.76,
               "final_rot_err": 0.556
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 2.724,
-              "final_rot_err": 0.773
             }
           }
         },
@@ -10566,69 +10566,69 @@
           "episode_index": 84,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 7.562,
-              "final_rot_err": 0.562
-            },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.161,
-              "final_rot_err": 0.368
-            },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.224,
-              "final_rot_err": 0.371
-            },
-            "MuJoCo (3ms)": {
-              "final_trans_err": 0.062,
-              "final_rot_err": 0.048
-            },
-            "TrajSim48step": {
-              "final_trans_err": 0.236,
-              "final_rot_err": 0.369
-            },
-            "TrajSimEnc": {
-              "final_trans_err": 0.241,
-              "final_rot_err": 0.366
-            },
-            "TrajSim5step": {
-              "final_trans_err": 0.328,
-              "final_rot_err": 0.385
-            },
-            "TrajSim": {
-              "final_trans_err": 0.236,
-              "final_rot_err": 0.369
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.026,
+              "final_rot_err": 0.026
             },
             "MuJoCo (5ms)": {
               "final_trans_err": 2.891,
               "final_rot_err": 2.689
             },
-            "FIGNet*": {
-              "final_trans_err": 0.887,
-              "final_rot_err": 0.05
-            },
             "TrajSim1step": {
               "final_trans_err": 0.252,
               "final_rot_err": 0.368
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.072,
-              "final_rot_err": 0.028
             },
             "MuJoCo (4ms)": {
               "final_trans_err": 2.586,
               "final_rot_err": 0.539
             },
+            "TrajSimEnc": {
+              "final_trans_err": 0.241,
+              "final_rot_err": 0.366
+            },
+            "FIGNet*": {
+              "final_trans_err": 0.887,
+              "final_rot_err": 0.05
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.072,
+              "final_rot_err": 0.028
+            },
+            "MuJoCo (3ms)": {
+              "final_trans_err": 0.062,
+              "final_rot_err": 0.048
+            },
+            "TrajSim": {
+              "final_trans_err": 0.236,
+              "final_rot_err": 0.369
+            },
+            "TrajSimNoTD": {
+              "final_trans_err": 0.161,
+              "final_rot_err": 0.368
+            },
+            "TrajSim5step": {
+              "final_trans_err": 0.328,
+              "final_rot_err": 0.385
+            },
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.224,
+              "final_rot_err": 0.371
+            },
             "TrajSimNoPF": {
               "final_trans_err": 0.292,
               "final_rot_err": 0.391
             },
+            "SDFSim": {
+              "final_trans_err": 7.562,
+              "final_rot_err": 0.562
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.236,
+              "final_rot_err": 0.369
+            },
             "TrajSim240step": {
               "final_trans_err": 0.208,
               "final_rot_err": 0.334
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.026,
-              "final_rot_err": 0.026
             }
           }
         },
@@ -10636,69 +10636,69 @@
           "episode_index": 96,
           "num_objects": 3,
           "methods": {
-            "SDFSim": {
-              "final_trans_err": 2.71,
-              "final_rot_err": 1.278
+            "MuJoCo (2ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.0
             },
-            "TrajSimNoTD": {
-              "final_trans_err": 0.623,
-              "final_rot_err": 0.456
+            "MuJoCo (5ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.0
             },
-            "TrajSimNoTDNoPF": {
-              "final_trans_err": 0.009,
+            "TrajSim1step": {
+              "final_trans_err": 0.636,
+              "final_rot_err": 0.38
+            },
+            "MuJoCo (4ms)": {
+              "final_trans_err": 0.0,
+              "final_rot_err": 0.0
+            },
+            "TrajSimEnc": {
+              "final_trans_err": 0.125,
+              "final_rot_err": 0.03
+            },
+            "FIGNet*": {
+              "final_trans_err": 1.005,
+              "final_rot_err": 0.513
+            },
+            "TrajSim24step": {
+              "final_trans_err": 0.016,
               "final_rot_err": 0.001
             },
             "MuJoCo (3ms)": {
               "final_trans_err": 0.0,
               "final_rot_err": 0.0
             },
-            "TrajSim48step": {
+            "TrajSim": {
               "final_trans_err": 0.074,
               "final_rot_err": 0.021
             },
-            "TrajSimEnc": {
-              "final_trans_err": 0.125,
-              "final_rot_err": 0.03
+            "TrajSimNoTD": {
+              "final_trans_err": 0.623,
+              "final_rot_err": 0.456
             },
             "TrajSim5step": {
               "final_trans_err": 0.017,
               "final_rot_err": 0.001
             },
-            "TrajSim": {
-              "final_trans_err": 0.074,
-              "final_rot_err": 0.021
-            },
-            "MuJoCo (5ms)": {
-              "final_trans_err": 0.0,
-              "final_rot_err": 0.0
-            },
-            "FIGNet*": {
-              "final_trans_err": 1.005,
-              "final_rot_err": 0.513
-            },
-            "TrajSim1step": {
-              "final_trans_err": 0.636,
-              "final_rot_err": 0.38
-            },
-            "TrajSim24step": {
-              "final_trans_err": 0.016,
+            "TrajSimNoTDNoPF": {
+              "final_trans_err": 0.009,
               "final_rot_err": 0.001
-            },
-            "MuJoCo (4ms)": {
-              "final_trans_err": 0.0,
-              "final_rot_err": 0.0
             },
             "TrajSimNoPF": {
               "final_trans_err": 0.524,
               "final_rot_err": 0.548
             },
+            "SDFSim": {
+              "final_trans_err": 2.71,
+              "final_rot_err": 1.278
+            },
+            "TrajSim48step": {
+              "final_trans_err": 0.074,
+              "final_rot_err": 0.021
+            },
             "TrajSim240step": {
               "final_trans_err": 0.208,
               "final_rot_err": 0.24
-            },
-            "MuJoCo (2ms)": {
-              "final_trans_err": 0.0,
-              "final_rot_err": 0.0
             }
           }
         }

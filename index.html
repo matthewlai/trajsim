@@ -173,11 +173,9 @@
     <section class="section" id="anchors">
       <div class="container">
         <div class="section-header">
-          <h2>Single-Inference Readout &amp; Step-Size Scaling</h2>
+          <h2>Step-Size Scaling</h2>
           <p class="section-subtitle">
-            Running the processor once per anchor lets TrajSim read out full trajectories in
-            parallel&mdash;larger steps (500ms&ndash;1000ms) accumulate less error while running
-            orders of magnitude faster.
+            What if we used bigger or smaller timesteps than 1 second? Smaller timesteps result in higher error accumulation, while larger timesteps result in higher penetration.
           </p>
         </div>
 
@@ -234,7 +232,7 @@
           <h2>Zero-Shot Stability Prediction (OOD)</h2>
           <p class="section-subtitle">
             Marginally stable and unstable stacks of 3&ndash;5 objects never seen during training
-            (50/50 split).
+            (50/50 split with rejection sampling).
           </p>
         </div>
 

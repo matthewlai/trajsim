@@ -1,0 +1,468 @@
+{
+  "metadata": {
+    "title": "TrajSim: Scalable Neural Trajectory Simulation for Rigid Contact Dynamics",
+    "short_title": "TrajSim",
+    "subtitle": "Under Review",
+    "authors": "Anonymous Authors",
+    "affiliation": "",
+    "anonymous": true,
+    "paper_url": "",
+    "code_url": "",
+    "bibtex": "@inproceedings{anonymous2026trajsim,\n  title     = {TrajSim: Scalable Neural Trajectory Simulation for Rigid Contact Dynamics},\n  author    = {Anonymous Authors},\n  booktitle = {Under Review},\n  year      = {2026}\n}"
+  },
+  "hero_group": "movi_c_main",
+  "groups": {
+    "movi_c_main": {
+      "name": "movi_c_main",
+      "dataset_key": "movi_c",
+      "title": "MOVi-C \u2014 1,000+ Held-Out 3D Scans",
+      "description": "Held-out 3D scanned objects with randomized physical properties.",
+      "num_rows": 1,
+      "num_cols": 4,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim",
+          "display_name": "TrajSim (Ours)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "FIGNet*",
+          "display_name": "FIGNet*",
+          "highlighted": false
+        },
+        {
+          "raw_label": "SDFSim",
+          "display_name": "SDF-Sim",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 7,
+          "video_path": "media/movi_c_main/ep_007.webm",
+          "poster_path": "media/movi_c_main/ep_007.jpg",
+          "size_mb": 1.63
+        },
+        {
+          "episode_index": 19,
+          "video_path": "media/movi_c_main/ep_019.webm",
+          "poster_path": "media/movi_c_main/ep_019.jpg",
+          "size_mb": 2.69
+        },
+        {
+          "episode_index": 34,
+          "video_path": "media/movi_c_main/ep_034.webm",
+          "poster_path": "media/movi_c_main/ep_034.jpg",
+          "size_mb": 2.86
+        },
+        {
+          "episode_index": 52,
+          "video_path": "media/movi_c_main/ep_052.webm",
+          "poster_path": "media/movi_c_main/ep_052.jpg",
+          "size_mb": 2.03
+        },
+        {
+          "episode_index": 71,
+          "video_path": "media/movi_c_main/ep_071.webm",
+          "poster_path": "media/movi_c_main/ep_071.jpg",
+          "size_mb": 1.41
+        },
+        {
+          "episode_index": 88,
+          "video_path": "media/movi_c_main/ep_088.webm",
+          "poster_path": "media/movi_c_main/ep_088.jpg",
+          "size_mb": 2.23
+        }
+      ]
+    },
+    "movi_b_main": {
+      "name": "movi_b_main",
+      "dataset_key": "movi_b",
+      "title": "MOVi-B \u2014 11 Geometric Shapes",
+      "description": "Elastic, rolling, sliding, and sustained multi-body contacts.",
+      "num_rows": 1,
+      "num_cols": 4,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim",
+          "display_name": "TrajSim (Ours)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "FIGNet*",
+          "display_name": "FIGNet*",
+          "highlighted": false
+        },
+        {
+          "raw_label": "SDFSim",
+          "display_name": "SDF-Sim",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 4,
+          "video_path": "media/movi_b_main/ep_004.webm",
+          "poster_path": "media/movi_b_main/ep_004.jpg",
+          "size_mb": 2.13
+        },
+        {
+          "episode_index": 23,
+          "video_path": "media/movi_b_main/ep_023.webm",
+          "poster_path": "media/movi_b_main/ep_023.jpg",
+          "size_mb": 2.36
+        },
+        {
+          "episode_index": 41,
+          "video_path": "media/movi_b_main/ep_041.webm",
+          "poster_path": "media/movi_b_main/ep_041.jpg",
+          "size_mb": 1.2
+        },
+        {
+          "episode_index": 66,
+          "video_path": "media/movi_b_main/ep_066.webm",
+          "poster_path": "media/movi_b_main/ep_066.jpg",
+          "size_mb": 2.04
+        },
+        {
+          "episode_index": 85,
+          "video_path": "media/movi_b_main/ep_085.webm",
+          "poster_path": "media/movi_b_main/ep_085.jpg",
+          "size_mb": 2.73
+        }
+      ]
+    },
+    "movi_c_anchors": {
+      "name": "movi_c_anchors",
+      "dataset_key": "movi_c",
+      "title": "MOVi-C \u2014 Anchor Intervals",
+      "description": "5s trajectories read out at 1000ms, 500ms, 100ms, 20ms, and 5000ms intervals.",
+      "num_rows": 2,
+      "num_cols": 3,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim48step",
+          "display_name": "TrajSim 1000ms (5 steps)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "TrajSim24step",
+          "display_name": "TrajSim 500ms (10 steps)",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim5step",
+          "display_name": "TrajSim 100ms (50 steps)",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim1step",
+          "display_name": "TrajSim 20ms (240 steps)",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim240step",
+          "display_name": "TrajSim 5000ms (1 step)",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 7,
+          "video_path": "media/movi_c_anchors/ep_007.webm",
+          "poster_path": "media/movi_c_anchors/ep_007.jpg",
+          "size_mb": 2.25
+        },
+        {
+          "episode_index": 34,
+          "video_path": "media/movi_c_anchors/ep_034.webm",
+          "poster_path": "media/movi_c_anchors/ep_034.jpg",
+          "size_mb": 4.01
+        },
+        {
+          "episode_index": 71,
+          "video_path": "media/movi_c_anchors/ep_071.webm",
+          "poster_path": "media/movi_c_anchors/ep_071.jpg",
+          "size_mb": 2.01
+        }
+      ]
+    },
+    "movi_b_anchors": {
+      "name": "movi_b_anchors",
+      "dataset_key": "movi_b",
+      "title": "MOVi-B \u2014 Anchor Intervals",
+      "description": "5s trajectories read out at 1000ms, 500ms, 100ms, 20ms, and 5000ms intervals.",
+      "num_rows": 2,
+      "num_cols": 3,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim48step",
+          "display_name": "TrajSim 1000ms (5 steps)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "TrajSim24step",
+          "display_name": "TrajSim 500ms (10 steps)",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim5step",
+          "display_name": "TrajSim 100ms (50 steps)",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim1step",
+          "display_name": "TrajSim 20ms (240 steps)",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim240step",
+          "display_name": "TrajSim 5000ms (1 step)",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 4,
+          "video_path": "media/movi_b_anchors/ep_004.webm",
+          "poster_path": "media/movi_b_anchors/ep_004.jpg",
+          "size_mb": 3.11
+        },
+        {
+          "episode_index": 41,
+          "video_path": "media/movi_b_anchors/ep_041.webm",
+          "poster_path": "media/movi_b_anchors/ep_041.jpg",
+          "size_mb": 1.8
+        }
+      ]
+    },
+    "stability_stable": {
+      "name": "stability_stable",
+      "dataset_key": "stability",
+      "title": "Stability (OOD) \u2014 Stable Stacks",
+      "description": "Marginally stable stacks that remain standing.",
+      "num_rows": 1,
+      "num_cols": 4,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim",
+          "display_name": "TrajSim (Ours)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "FIGNet*",
+          "display_name": "FIGNet*",
+          "highlighted": false
+        },
+        {
+          "raw_label": "SDFSim",
+          "display_name": "SDF-Sim",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 6,
+          "video_path": "media/stability_stable/ep_006.webm",
+          "poster_path": "media/stability_stable/ep_006.jpg",
+          "size_mb": 2.03
+        },
+        {
+          "episode_index": 28,
+          "video_path": "media/stability_stable/ep_028.webm",
+          "poster_path": "media/stability_stable/ep_028.jpg",
+          "size_mb": 1.12
+        },
+        {
+          "episode_index": 62,
+          "video_path": "media/stability_stable/ep_062.webm",
+          "poster_path": "media/stability_stable/ep_062.jpg",
+          "size_mb": 2.6
+        }
+      ]
+    },
+    "stability_unstable": {
+      "name": "stability_unstable",
+      "dataset_key": "stability",
+      "title": "Stability (OOD) \u2014 Unstable Stacks",
+      "description": "Marginally unstable stacks that topple.",
+      "num_rows": 1,
+      "num_cols": 4,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim",
+          "display_name": "TrajSim (Ours)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "FIGNet*",
+          "display_name": "FIGNet*",
+          "highlighted": false
+        },
+        {
+          "raw_label": "SDFSim",
+          "display_name": "SDF-Sim",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 9,
+          "video_path": "media/stability_unstable/ep_009.webm",
+          "poster_path": "media/stability_unstable/ep_009.jpg",
+          "size_mb": 2.43
+        },
+        {
+          "episode_index": 35,
+          "video_path": "media/stability_unstable/ep_035.webm",
+          "poster_path": "media/stability_unstable/ep_035.jpg",
+          "size_mb": 1.94
+        },
+        {
+          "episode_index": 73,
+          "video_path": "media/stability_unstable/ep_073.webm",
+          "poster_path": "media/stability_unstable/ep_073.jpg",
+          "size_mb": 1.78
+        }
+      ]
+    },
+    "movi_c_ablations": {
+      "name": "movi_c_ablations",
+      "dataset_key": "movi_c",
+      "title": "MOVi-C \u2014 Ablations",
+      "description": "Full TrajSim vs. removing TD, PF, both, or injecting t_query at the encoder.",
+      "num_rows": 2,
+      "num_cols": 3,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim",
+          "display_name": "TrajSim (Ours)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "TrajSimNoTD",
+          "display_name": "TrajSim - TD",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSimNoPF",
+          "display_name": "TrajSim - PF",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSimNoTDNoPF",
+          "display_name": "TrajSim - TD - PF",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSimEnc",
+          "display_name": "TrajSim Encoder Tquery",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 19,
+          "video_path": "media/movi_c_ablations/ep_019.webm",
+          "poster_path": "media/movi_c_ablations/ep_019.jpg",
+          "size_mb": 3.42
+        },
+        {
+          "episode_index": 52,
+          "video_path": "media/movi_c_ablations/ep_052.webm",
+          "poster_path": "media/movi_c_ablations/ep_052.jpg",
+          "size_mb": 3.0
+        }
+      ]
+    },
+    "movi_b_ablations": {
+      "name": "movi_b_ablations",
+      "dataset_key": "movi_b",
+      "title": "MOVi-B \u2014 Ablations",
+      "description": "Full TrajSim vs. removing TD, PF, both, or injecting t_query at the encoder.",
+      "num_rows": 2,
+      "num_cols": 3,
+      "methods": [
+        {
+          "raw_label": "ground_truth",
+          "display_name": "Ground Truth",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSim",
+          "display_name": "TrajSim (Ours)",
+          "highlighted": true
+        },
+        {
+          "raw_label": "TrajSimNoTD",
+          "display_name": "TrajSim - TD",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSimNoPF",
+          "display_name": "TrajSim - PF",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSimNoTDNoPF",
+          "display_name": "TrajSim - TD - PF",
+          "highlighted": false
+        },
+        {
+          "raw_label": "TrajSimEnc",
+          "display_name": "TrajSim Encoder Tquery",
+          "highlighted": false
+        }
+      ],
+      "episodes": [
+        {
+          "episode_index": 23,
+          "video_path": "media/movi_b_ablations/ep_023.webm",
+          "poster_path": "media/movi_b_ablations/ep_023.jpg",
+          "size_mb": 3.19
+        },
+        {
+          "episode_index": 66,
+          "video_path": "media/movi_b_ablations/ep_066.webm",
+          "poster_path": "media/movi_b_ablations/ep_066.jpg",
+          "size_mb": 2.48
+        }
+      ]
+    }
+  }
+}

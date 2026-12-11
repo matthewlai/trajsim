@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrajSim: Scalable Neural Trajectory Simulation for Rigid Contact Dynamics</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='18' font-weight='bold' fill='white'>T</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top" id="nav-brand">TrajSim</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#rollouts">Results</a>
+        <a href="#method">Method</a>
+        <a href="#anchors">Step Size &amp; Readout</a>
+        <a href="#stability">Stability</a>
+        <a href="#ablations">Ablations</a>
+        <a href="#bibtex" id="nav-bibtex">BibTeX</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1 class="hero-title" id="hero-title">
+          TrajSim: Scalable Neural Trajectory Simulation for Rigid Contact Dynamics
+        </h1>
+        <p class="hero-authors" id="hero-authors">Anonymous Authors</p>
+        <p class="hero-lead">
+          <strong>TrajSim</strong> predicts entire seconds-long rigid-body trajectories in a single
+          forward pass&mdash;queryable at any future time up to 1s&mdash;matching or beating
+          state-of-the-art simulators at over 100&times; the speed.
+        </p>
+        <div class="hero-actions" id="hero-actions" hidden></div>
+
+        <!-- Key Highlights Strip -->
+        <div class="stat-grid" id="highlight-stats">
+          <div class="stat-card">
+            <div class="stat-value" id="stat-speedup-mc">&gt;100&times;</div>
+            <div class="stat-label">Faster than FIGNet* (MOVi-C)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value" id="stat-speedup-mj">&gt;5&times;</div>
+            <div class="stat-label">Faster than MuJoCo 5ms (MOVi-C)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">1.0 s</div>
+            <div class="stat-label">Single-inference horizon (48 frames)</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">24 h &middot; 1 GPU</div>
+            <div class="stat-label">vs. 10 days on 8 GPUs (FIGNet*)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Results: Rollout Comparisons + Benchmarks -->
+    <section class="section" id="rollouts">
+      <div class="container">
+        <div class="section-header">
+          <h2>Rollout Comparisons &amp; Benchmarks</h2>
+          <p class="section-subtitle">
+            TrajSim steps <strong>1 second (48 frames)</strong> per inference vs. 21ms autoregressive
+            steps for FIGNet* and SDF-Sim, evaluated over 100 held-out 5s scenes.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" id="main-dataset-tabs">
+          <button class="tab-btn active" data-group="movi_c_main" type="button">
+            MOVi-C (1,000+ Held-Out 3D Scans)
+          </button>
+          <button class="tab-btn" data-group="movi_b_main" type="button">
+            MOVi-B (11 Shapes)
+          </button>
+        </div>
+
+        <div class="theater-card" id="main-theater">
+          <div class="theater-topbar">
+            <div>
+              <h3 class="theater-title" id="main-group-title"></h3>
+              <p class="theater-desc" id="main-group-desc"></p>
+            </div>
+            <div class="theater-meta" id="main-episode-meta"></div>
+          </div>
+          <div class="video-stage">
+            <video id="main-video" muted playsinline preload="auto"></video>
+          </div>
+          <div class="player-controls" data-player-for="main-video">
+            <button class="ctrl-btn ctrl-play" type="button">Play</button>
+            <input class="ctrl-scrub" type="range" min="0" max="1000" value="0" aria-label="Seek timeline" />
+            <span class="ctrl-time">0.00s / 5.00s</span>
+            <div class="speed-group">
+              <button class="speed-btn" data-speed="0.25" type="button">0.25&times;</button>
+              <button class="speed-btn" data-speed="0.5" type="button">0.5&times;</button>
+              <button class="speed-btn active" data-speed="1" type="button">1&times;</button>
+            </div>
+          </div>
+          <div class="episode-strip" id="main-episode-strip" aria-label="Select episode"></div>
+        </div>
+
+        <!-- Main Quantitative Benchmarks (Synced with MOVi-C / MOVi-B tab above) -->
+        <div class="charts-grid-2 charts-spaced">
+          <div class="chart-card">
+            <div class="chart-title">Translation Error vs. Simulated Time</div>
+            <div class="chart-subtitle">Median translation error (m) over 5s</div>
+            <div class="chart-mount" id="chart-trans-curve"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Runtime per Episode (Log Scale)</div>
+            <div class="chart-subtitle">Median seconds/episode (IQR)</div>
+            <div class="chart-mount" id="chart-runtime-bar"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Accuracy vs. Runtime Frontier</div>
+            <div class="chart-subtitle">Lower-left is faster and more accurate</div>
+            <div class="chart-mount" id="chart-pareto"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Average Penetration Depth at 5s</div>
+            <div class="chart-subtitle">Mean all-pairs penetration (mm &plusmn; SEM)</div>
+            <div class="chart-mount" id="chart-penetration-bar"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Method -->
+    <section class="section section-alt" id="method">
+      <div class="container">
+        <div class="section-header">
+          <h2>Method: Trajectories as Primitives</h2>
+          <p class="section-subtitle">
+            Each mesh is encoded once into a fixed-length latent (<em>O(F)</em> scaling, independent
+            of active contacts). Interactions occur in trajectory space without
+            <em>t</em><sub>query</sub>, which is injected only at decode time.
+          </p>
+        </div>
+
+        <figure class="diagram-card figure-card">
+          <img
+            class="figure-img"
+            src="figures/model_arch.png"
+            alt="TrajSim model architecture: Geometry and Object Encoders, 15 Message Passing Rounds, and Object Decoder / Temporal Sampler"
+          />
+          <figcaption class="figure-caption">
+            <strong>Model Architecture.</strong> Per-object mesh encoding, 15 object-level
+            message-passing rounds in trajectory space, and lightweight per-object temporal decoding.
+          </figcaption>
+        </figure>
+
+        <figure class="diagram-card figure-card">
+          <img
+            class="figure-img"
+            src="figures/framework.png"
+            alt="TrajSim training recipe: arbitrary temporal queries and Ground-Truth, Push-Forward, and Temporal Self-Distillation losses"
+          />
+          <figcaption class="figure-caption">
+            <strong>Training Recipe.</strong> Ground-truth supervision anchors short horizons,
+            push-forward corrects self-generated error, and temporal self-distillation extends
+            consistency to 1-second jumps.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Single-Inference Trajectory Readout & Step-Size Analysis -->
+    <section class="section" id="anchors">
+      <div class="container">
+        <div class="section-header">
+          <h2>Single-Inference Readout &amp; Step-Size Scaling</h2>
+          <p class="section-subtitle">
+            Running the processor once per anchor lets TrajSim read out full trajectories in
+            parallel&mdash;larger steps (500ms&ndash;1000ms) accumulate less error while running
+            orders of magnitude faster.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" id="anchor-dataset-tabs">
+          <button class="tab-btn active" data-group="movi_c_anchors" data-dataset="movi_c" type="button">MOVi-C</button>
+          <button class="tab-btn" data-group="movi_b_anchors" data-dataset="movi_b" type="button">MOVi-B</button>
+        </div>
+
+        <div class="theater-card">
+          <div class="theater-topbar">
+            <div>
+              <h3 class="theater-title" id="anchor-group-title"></h3>
+              <p class="theater-desc" id="anchor-group-desc"></p>
+            </div>
+            <div class="theater-meta" id="anchor-episode-meta"></div>
+          </div>
+          <div class="video-stage video-stage-tall">
+            <video id="anchor-video" muted playsinline preload="metadata"></video>
+          </div>
+          <div class="player-controls" data-player-for="anchor-video">
+            <button class="ctrl-btn ctrl-play" type="button">Play</button>
+            <input class="ctrl-scrub" type="range" min="0" max="1000" value="0" aria-label="Seek timeline" />
+            <span class="ctrl-time">0.00s / 5.00s</span>
+            <div class="speed-group">
+              <button class="speed-btn" data-speed="0.25" type="button">0.25&times;</button>
+              <button class="speed-btn" data-speed="0.5" type="button">0.5&times;</button>
+              <button class="speed-btn active" data-speed="1" type="button">1&times;</button>
+            </div>
+          </div>
+          <div class="episode-strip" id="anchor-episode-strip" aria-label="Select anchor episode"></div>
+        </div>
+
+        <!-- Step-Size Sweep Charts (Synced with MOVi-C / MOVi-B tab above) -->
+        <div class="charts-grid-2 charts-spaced">
+          <div class="chart-card">
+            <div class="chart-title">Final Translation Error vs. Step Size</div>
+            <div class="chart-subtitle">Median (m) at 5s (IQR)</div>
+            <div class="chart-mount" id="chart-step-trans"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Average Penetration vs. Step Size</div>
+            <div class="chart-subtitle">Mean all-pairs penetration (mm &plusmn; SEM)</div>
+            <div class="chart-mount" id="chart-step-pen"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Out-of-Distribution Stability Prediction -->
+    <section class="section section-alt" id="stability">
+      <div class="container">
+        <div class="section-header">
+          <h2>Zero-Shot Stability Prediction (OOD)</h2>
+          <p class="section-subtitle">
+            Marginally stable and unstable stacks of 3&ndash;5 objects never seen during training
+            (50/50 split).
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" id="stability-tabs">
+          <button class="tab-btn active" data-group="stability_stable" type="button">
+            Stable Stacks
+          </button>
+          <button class="tab-btn" data-group="stability_unstable" type="button">
+            Unstable Stacks
+          </button>
+        </div>
+
+        <div class="theater-card">
+          <div class="theater-topbar">
+            <div>
+              <h3 class="theater-title" id="stability-group-title"></h3>
+              <p class="theater-desc" id="stability-group-desc"></p>
+            </div>
+            <div class="theater-meta" id="stability-episode-meta"></div>
+          </div>
+          <div class="video-stage">
+            <video id="stability-video" muted playsinline preload="metadata"></video>
+          </div>
+          <div class="player-controls" data-player-for="stability-video">
+            <button class="ctrl-btn ctrl-play" type="button">Play</button>
+            <input class="ctrl-scrub" type="range" min="0" max="1000" value="0" aria-label="Seek timeline" />
+            <span class="ctrl-time">0.00s / 5.00s</span>
+            <div class="speed-group">
+              <button class="speed-btn" data-speed="0.25" type="button">0.25&times;</button>
+              <button class="speed-btn" data-speed="0.5" type="button">0.5&times;</button>
+              <button class="speed-btn active" data-speed="1" type="button">1&times;</button>
+            </div>
+          </div>
+          <div class="episode-strip" id="stability-episode-strip" aria-label="Select stability episode"></div>
+        </div>
+
+        <!-- Stability Quantitative Benchmarks -->
+        <div class="charts-grid-2 charts-spaced">
+          <div class="chart-card">
+            <div class="chart-title">Translation Error vs. Simulated Time</div>
+            <div class="chart-subtitle">Median translation error (m) over 5s</div>
+            <div class="chart-mount" id="chart-stab-trans-curve"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Runtime per Episode (Log Scale)</div>
+            <div class="chart-subtitle">Median seconds/episode (IQR)</div>
+            <div class="chart-mount" id="chart-stab-runtime-bar"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Accuracy vs. Runtime Frontier</div>
+            <div class="chart-subtitle">Lower-left is faster and more accurate</div>
+            <div class="chart-mount" id="chart-stab-pareto"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Average Penetration Depth at 5s</div>
+            <div class="chart-subtitle">Mean all-pairs penetration (mm &plusmn; SEM)</div>
+            <div class="chart-mount" id="chart-stab-penetration-bar"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ablation Studies -->
+    <section class="section" id="ablations">
+      <div class="container">
+        <div class="section-header">
+          <h2>Ablation Studies</h2>
+          <p class="section-subtitle">
+            Temporal self-distillation (-TD) and push-forward (-PF) are critical for low penetration
+            and long-horizon accuracy, and withholding <em>t</em><sub>query</sub> until the decoder
+            improves both speed and fidelity.
+          </p>
+        </div>
+
+        <div class="tab-bar" role="tablist" id="ablation-dataset-tabs">
+          <button class="tab-btn active" data-group="movi_c_ablations" data-dataset="movi_c" type="button">MOVi-C</button>
+          <button class="tab-btn" data-group="movi_b_ablations" data-dataset="movi_b" type="button">MOVi-B</button>
+        </div>
+
+        <!-- Visual Ablation Video -->
+        <div class="theater-card">
+          <div class="theater-topbar">
+            <div>
+              <h3 class="theater-title" id="ablation-group-title"></h3>
+              <p class="theater-desc" id="ablation-group-desc"></p>
+            </div>
+            <div class="theater-meta" id="ablation-episode-meta"></div>
+          </div>
+          <div class="video-stage video-stage-tall">
+            <video id="ablation-video" muted playsinline preload="metadata"></video>
+          </div>
+          <div class="player-controls" data-player-for="ablation-video">
+            <button class="ctrl-btn ctrl-play" type="button">Play</button>
+            <input class="ctrl-scrub" type="range" min="0" max="1000" value="0" aria-label="Seek timeline" />
+            <span class="ctrl-time">0.00s / 5.00s</span>
+            <div class="speed-group">
+              <button class="speed-btn" data-speed="0.25" type="button">0.25&times;</button>
+              <button class="speed-btn" data-speed="0.5" type="button">0.5&times;</button>
+              <button class="speed-btn active" data-speed="1" type="button">1&times;</button>
+            </div>
+          </div>
+          <div class="episode-strip" id="ablation-episode-strip" aria-label="Select ablation episode"></div>
+        </div>
+
+        <div class="charts-grid-2 charts-spaced">
+          <div class="chart-card">
+            <div class="chart-title">Final Translation Error at 5s</div>
+            <div class="chart-subtitle">Median (m) (IQR)</div>
+            <div class="chart-mount" id="chart-ablation-trans"></div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-title">Average Penetration Depth at 5s</div>
+            <div class="chart-subtitle">Mean all-pairs penetration (mm &plusmn; SEM)</div>
+            <div class="chart-mount" id="chart-ablation-pen"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BibTeX (automatically hidden while anonymous=true) -->
+    <section class="section section-alt" id="bibtex" hidden>
+      <div class="container container-narrow">
+        <div class="section-header">
+          <h2>BibTeX</h2>
+        </div>
+        <div class="bibtex-card">
+          <button class="copy-btn" id="copy-bibtex-btn" type="button">Copy BibTeX</button>
+          <pre><code id="bibtex-code"></code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="chart-tooltip" id="chart-tooltip" role="tooltip" hidden></div>
+  <script src="data/site_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -43,40 +43,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 7,
-          "video_path": "media/movi_c_main/ep_007.webm",
-          "poster_path": "media/movi_c_main/ep_007.jpg",
-          "size_mb": 1.6
+          "episode_index": 39,
+          "video_path": "media/movi_c_main/ep_039.webm",
+          "poster_path": "media/movi_c_main/ep_039.jpg",
+          "size_mb": 2.89
         },
         {
-          "episode_index": 19,
-          "video_path": "media/movi_c_main/ep_019.webm",
-          "poster_path": "media/movi_c_main/ep_019.jpg",
-          "size_mb": 2.66
+          "episode_index": 91,
+          "video_path": "media/movi_c_main/ep_091.webm",
+          "poster_path": "media/movi_c_main/ep_091.jpg",
+          "size_mb": 2.82
         },
         {
-          "episode_index": 34,
-          "video_path": "media/movi_c_main/ep_034.webm",
-          "poster_path": "media/movi_c_main/ep_034.jpg",
-          "size_mb": 2.83
+          "episode_index": 84,
+          "video_path": "media/movi_c_main/ep_084.webm",
+          "poster_path": "media/movi_c_main/ep_084.jpg",
+          "size_mb": 2.64
         },
         {
-          "episode_index": 52,
-          "video_path": "media/movi_c_main/ep_052.webm",
-          "poster_path": "media/movi_c_main/ep_052.jpg",
-          "size_mb": 2.0
+          "episode_index": 25,
+          "video_path": "media/movi_c_main/ep_025.webm",
+          "poster_path": "media/movi_c_main/ep_025.jpg",
+          "size_mb": 3.01
         },
         {
-          "episode_index": 71,
-          "video_path": "media/movi_c_main/ep_071.webm",
-          "poster_path": "media/movi_c_main/ep_071.jpg",
-          "size_mb": 1.38
+          "episode_index": 73,
+          "video_path": "media/movi_c_main/ep_073.webm",
+          "poster_path": "media/movi_c_main/ep_073.jpg",
+          "size_mb": 2.21
         },
         {
-          "episode_index": 88,
-          "video_path": "media/movi_c_main/ep_088.webm",
-          "poster_path": "media/movi_c_main/ep_088.jpg",
-          "size_mb": 2.2
+          "episode_index": 28,
+          "video_path": "media/movi_c_main/ep_028.webm",
+          "poster_path": "media/movi_c_main/ep_028.jpg",
+          "size_mb": 2.22
+        },
+        {
+          "episode_index": 57,
+          "video_path": "media/movi_c_main/ep_057.webm",
+          "poster_path": "media/movi_c_main/ep_057.jpg",
+          "size_mb": 2.01
+        },
+        {
+          "episode_index": 94,
+          "video_path": "media/movi_c_main/ep_094.webm",
+          "poster_path": "media/movi_c_main/ep_094.jpg",
+          "size_mb": 2.34
         }
       ],
       "full_reel": {
@@ -117,34 +129,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 4,
-          "video_path": "media/movi_b_main/ep_004.webm",
-          "poster_path": "media/movi_b_main/ep_004.jpg",
-          "size_mb": 2.1
+          "episode_index": 76,
+          "video_path": "media/movi_b_main/ep_076.webm",
+          "poster_path": "media/movi_b_main/ep_076.jpg",
+          "size_mb": 2.2
         },
         {
-          "episode_index": 23,
-          "video_path": "media/movi_b_main/ep_023.webm",
-          "poster_path": "media/movi_b_main/ep_023.jpg",
-          "size_mb": 2.33
+          "episode_index": 63,
+          "video_path": "media/movi_b_main/ep_063.webm",
+          "poster_path": "media/movi_b_main/ep_063.jpg",
+          "size_mb": 2.13
         },
         {
-          "episode_index": 41,
-          "video_path": "media/movi_b_main/ep_041.webm",
-          "poster_path": "media/movi_b_main/ep_041.jpg",
-          "size_mb": 1.17
+          "episode_index": 59,
+          "video_path": "media/movi_b_main/ep_059.webm",
+          "poster_path": "media/movi_b_main/ep_059.jpg",
+          "size_mb": 1.76
         },
         {
-          "episode_index": 66,
-          "video_path": "media/movi_b_main/ep_066.webm",
-          "poster_path": "media/movi_b_main/ep_066.jpg",
-          "size_mb": 2.01
+          "episode_index": 14,
+          "video_path": "media/movi_b_main/ep_014.webm",
+          "poster_path": "media/movi_b_main/ep_014.jpg",
+          "size_mb": 2.36
         },
         {
-          "episode_index": 85,
-          "video_path": "media/movi_b_main/ep_085.webm",
-          "poster_path": "media/movi_b_main/ep_085.jpg",
-          "size_mb": 2.7
+          "episode_index": 95,
+          "video_path": "media/movi_b_main/ep_095.webm",
+          "poster_path": "media/movi_b_main/ep_095.jpg",
+          "size_mb": 2.11
+        },
+        {
+          "episode_index": 35,
+          "video_path": "media/movi_b_main/ep_035.webm",
+          "poster_path": "media/movi_b_main/ep_035.jpg",
+          "size_mb": 1.54
+        },
+        {
+          "episode_index": 29,
+          "video_path": "media/movi_b_main/ep_029.webm",
+          "poster_path": "media/movi_b_main/ep_029.jpg",
+          "size_mb": 2.48
+        },
+        {
+          "episode_index": 49,
+          "video_path": "media/movi_b_main/ep_049.webm",
+          "poster_path": "media/movi_b_main/ep_049.jpg",
+          "size_mb": 2.13
         }
       ],
       "full_reel": {
@@ -195,22 +225,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 7,
-          "video_path": "media/movi_c_anchors/ep_007.webm",
-          "poster_path": "media/movi_c_anchors/ep_007.jpg",
-          "size_mb": 2.22
+          "episode_index": 39,
+          "video_path": "media/movi_c_anchors/ep_039.webm",
+          "poster_path": "media/movi_c_anchors/ep_039.jpg",
+          "size_mb": 4.42
         },
         {
-          "episode_index": 34,
-          "video_path": "media/movi_c_anchors/ep_034.webm",
-          "poster_path": "media/movi_c_anchors/ep_034.jpg",
-          "size_mb": 3.97
+          "episode_index": 97,
+          "video_path": "media/movi_c_anchors/ep_097.webm",
+          "poster_path": "media/movi_c_anchors/ep_097.jpg",
+          "size_mb": 2.65
         },
         {
-          "episode_index": 71,
-          "video_path": "media/movi_c_anchors/ep_071.webm",
-          "poster_path": "media/movi_c_anchors/ep_071.jpg",
-          "size_mb": 1.98
+          "episode_index": 91,
+          "video_path": "media/movi_c_anchors/ep_091.webm",
+          "poster_path": "media/movi_c_anchors/ep_091.jpg",
+          "size_mb": 4.34
+        },
+        {
+          "episode_index": 25,
+          "video_path": "media/movi_c_anchors/ep_025.webm",
+          "poster_path": "media/movi_c_anchors/ep_025.jpg",
+          "size_mb": 4.36
+        },
+        {
+          "episode_index": 84,
+          "video_path": "media/movi_c_anchors/ep_084.webm",
+          "poster_path": "media/movi_c_anchors/ep_084.jpg",
+          "size_mb": 3.86
+        },
+        {
+          "episode_index": 48,
+          "video_path": "media/movi_c_anchors/ep_048.webm",
+          "poster_path": "media/movi_c_anchors/ep_048.jpg",
+          "size_mb": 4.51
+        },
+        {
+          "episode_index": 81,
+          "video_path": "media/movi_c_anchors/ep_081.webm",
+          "poster_path": "media/movi_c_anchors/ep_081.jpg",
+          "size_mb": 3.08
+        },
+        {
+          "episode_index": 28,
+          "video_path": "media/movi_c_anchors/ep_028.webm",
+          "poster_path": "media/movi_c_anchors/ep_028.jpg",
+          "size_mb": 3.06
         }
       ],
       "full_reel": {
@@ -261,16 +321,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 4,
-          "video_path": "media/movi_b_anchors/ep_004.webm",
-          "poster_path": "media/movi_b_anchors/ep_004.jpg",
-          "size_mb": 3.07
+          "episode_index": 59,
+          "video_path": "media/movi_b_anchors/ep_059.webm",
+          "poster_path": "media/movi_b_anchors/ep_059.jpg",
+          "size_mb": 2.56
         },
         {
-          "episode_index": 41,
-          "video_path": "media/movi_b_anchors/ep_041.webm",
-          "poster_path": "media/movi_b_anchors/ep_041.jpg",
-          "size_mb": 1.76
+          "episode_index": 52,
+          "video_path": "media/movi_b_anchors/ep_052.webm",
+          "poster_path": "media/movi_b_anchors/ep_052.jpg",
+          "size_mb": 2.54
+        },
+        {
+          "episode_index": 14,
+          "video_path": "media/movi_b_anchors/ep_014.webm",
+          "poster_path": "media/movi_b_anchors/ep_014.jpg",
+          "size_mb": 3.32
+        },
+        {
+          "episode_index": 73,
+          "video_path": "media/movi_b_anchors/ep_073.webm",
+          "poster_path": "media/movi_b_anchors/ep_073.jpg",
+          "size_mb": 4.39
+        },
+        {
+          "episode_index": 76,
+          "video_path": "media/movi_b_anchors/ep_076.webm",
+          "poster_path": "media/movi_b_anchors/ep_076.jpg",
+          "size_mb": 3.2
+        },
+        {
+          "episode_index": 63,
+          "video_path": "media/movi_b_anchors/ep_063.webm",
+          "poster_path": "media/movi_b_anchors/ep_063.jpg",
+          "size_mb": 3.04
+        },
+        {
+          "episode_index": 27,
+          "video_path": "media/movi_b_anchors/ep_027.webm",
+          "poster_path": "media/movi_b_anchors/ep_027.jpg",
+          "size_mb": 2.39
+        },
+        {
+          "episode_index": 26,
+          "video_path": "media/movi_b_anchors/ep_026.webm",
+          "poster_path": "media/movi_b_anchors/ep_026.jpg",
+          "size_mb": 2.59
         }
       ],
       "full_reel": {
@@ -311,22 +407,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 6,
-          "video_path": "media/stability_stable/ep_006.webm",
-          "poster_path": "media/stability_stable/ep_006.jpg",
+          "episode_index": 96,
+          "video_path": "media/stability_stable/ep_096.webm",
+          "poster_path": "media/stability_stable/ep_096.jpg",
           "size_mb": 2.0
         },
         {
-          "episode_index": 28,
-          "video_path": "media/stability_stable/ep_028.webm",
-          "poster_path": "media/stability_stable/ep_028.jpg",
-          "size_mb": 1.09
+          "episode_index": 4,
+          "video_path": "media/stability_stable/ep_004.webm",
+          "poster_path": "media/stability_stable/ep_004.jpg",
+          "size_mb": 1.28
         },
         {
-          "episode_index": 62,
-          "video_path": "media/stability_stable/ep_062.webm",
-          "poster_path": "media/stability_stable/ep_062.jpg",
-          "size_mb": 2.57
+          "episode_index": 46,
+          "video_path": "media/stability_stable/ep_046.webm",
+          "poster_path": "media/stability_stable/ep_046.jpg",
+          "size_mb": 1.71
+        },
+        {
+          "episode_index": 84,
+          "video_path": "media/stability_stable/ep_084.webm",
+          "poster_path": "media/stability_stable/ep_084.jpg",
+          "size_mb": 1.44
+        },
+        {
+          "episode_index": 50,
+          "video_path": "media/stability_stable/ep_050.webm",
+          "poster_path": "media/stability_stable/ep_050.jpg",
+          "size_mb": 1.53
+        },
+        {
+          "episode_index": 66,
+          "video_path": "media/stability_stable/ep_066.webm",
+          "poster_path": "media/stability_stable/ep_066.jpg",
+          "size_mb": 0.9
+        },
+        {
+          "episode_index": 52,
+          "video_path": "media/stability_stable/ep_052.webm",
+          "poster_path": "media/stability_stable/ep_052.jpg",
+          "size_mb": 0.96
+        },
+        {
+          "episode_index": 2,
+          "video_path": "media/stability_stable/ep_002.webm",
+          "poster_path": "media/stability_stable/ep_002.jpg",
+          "size_mb": 1.66
         }
       ],
       "full_reel": {
@@ -367,10 +493,10 @@
       ],
       "episodes": [
         {
-          "episode_index": 9,
-          "video_path": "media/stability_unstable/ep_009.webm",
-          "poster_path": "media/stability_unstable/ep_009.jpg",
-          "size_mb": 2.4
+          "episode_index": 1,
+          "video_path": "media/stability_unstable/ep_001.webm",
+          "poster_path": "media/stability_unstable/ep_001.jpg",
+          "size_mb": 3.15
         },
         {
           "episode_index": 35,
@@ -379,10 +505,40 @@
           "size_mb": 1.92
         },
         {
-          "episode_index": 73,
-          "video_path": "media/stability_unstable/ep_073.webm",
-          "poster_path": "media/stability_unstable/ep_073.jpg",
-          "size_mb": 1.76
+          "episode_index": 9,
+          "video_path": "media/stability_unstable/ep_009.webm",
+          "poster_path": "media/stability_unstable/ep_009.jpg",
+          "size_mb": 2.4
+        },
+        {
+          "episode_index": 67,
+          "video_path": "media/stability_unstable/ep_067.webm",
+          "poster_path": "media/stability_unstable/ep_067.jpg",
+          "size_mb": 2.06
+        },
+        {
+          "episode_index": 37,
+          "video_path": "media/stability_unstable/ep_037.webm",
+          "poster_path": "media/stability_unstable/ep_037.jpg",
+          "size_mb": 1.44
+        },
+        {
+          "episode_index": 5,
+          "video_path": "media/stability_unstable/ep_005.webm",
+          "poster_path": "media/stability_unstable/ep_005.jpg",
+          "size_mb": 1.21
+        },
+        {
+          "episode_index": 59,
+          "video_path": "media/stability_unstable/ep_059.webm",
+          "poster_path": "media/stability_unstable/ep_059.jpg",
+          "size_mb": 1.52
+        },
+        {
+          "episode_index": 33,
+          "video_path": "media/stability_unstable/ep_033.webm",
+          "poster_path": "media/stability_unstable/ep_033.jpg",
+          "size_mb": 2.27
         }
       ],
       "full_reel": {
@@ -433,16 +589,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 19,
-          "video_path": "media/movi_c_ablations/ep_019.webm",
-          "poster_path": "media/movi_c_ablations/ep_019.jpg",
-          "size_mb": 3.38
+          "episode_index": 39,
+          "video_path": "media/movi_c_ablations/ep_039.webm",
+          "poster_path": "media/movi_c_ablations/ep_039.jpg",
+          "size_mb": 3.97
         },
         {
-          "episode_index": 52,
-          "video_path": "media/movi_c_ablations/ep_052.webm",
-          "poster_path": "media/movi_c_ablations/ep_052.jpg",
-          "size_mb": 2.96
+          "episode_index": 86,
+          "video_path": "media/movi_c_ablations/ep_086.webm",
+          "poster_path": "media/movi_c_ablations/ep_086.jpg",
+          "size_mb": 4.06
+        },
+        {
+          "episode_index": 91,
+          "video_path": "media/movi_c_ablations/ep_091.webm",
+          "poster_path": "media/movi_c_ablations/ep_091.jpg",
+          "size_mb": 3.97
+        },
+        {
+          "episode_index": 83,
+          "video_path": "media/movi_c_ablations/ep_083.webm",
+          "poster_path": "media/movi_c_ablations/ep_083.jpg",
+          "size_mb": 4.39
+        },
+        {
+          "episode_index": 28,
+          "video_path": "media/movi_c_ablations/ep_028.webm",
+          "poster_path": "media/movi_c_ablations/ep_028.jpg",
+          "size_mb": 3.02
+        },
+        {
+          "episode_index": 51,
+          "video_path": "media/movi_c_ablations/ep_051.webm",
+          "poster_path": "media/movi_c_ablations/ep_051.jpg",
+          "size_mb": 4.42
+        },
+        {
+          "episode_index": 25,
+          "video_path": "media/movi_c_ablations/ep_025.webm",
+          "poster_path": "media/movi_c_ablations/ep_025.jpg",
+          "size_mb": 4.07
+        },
+        {
+          "episode_index": 97,
+          "video_path": "media/movi_c_ablations/ep_097.webm",
+          "poster_path": "media/movi_c_ablations/ep_097.jpg",
+          "size_mb": 2.56
         }
       ],
       "full_reel": {
@@ -493,16 +685,52 @@
       ],
       "episodes": [
         {
-          "episode_index": 23,
-          "video_path": "media/movi_b_ablations/ep_023.webm",
-          "poster_path": "media/movi_b_ablations/ep_023.jpg",
-          "size_mb": 3.15
+          "episode_index": 63,
+          "video_path": "media/movi_b_ablations/ep_063.webm",
+          "poster_path": "media/movi_b_ablations/ep_063.jpg",
+          "size_mb": 2.97
         },
         {
-          "episode_index": 66,
-          "video_path": "media/movi_b_ablations/ep_066.webm",
-          "poster_path": "media/movi_b_ablations/ep_066.jpg",
-          "size_mb": 2.45
+          "episode_index": 31,
+          "video_path": "media/movi_b_ablations/ep_031.webm",
+          "poster_path": "media/movi_b_ablations/ep_031.jpg",
+          "size_mb": 4.19
+        },
+        {
+          "episode_index": 29,
+          "video_path": "media/movi_b_ablations/ep_029.webm",
+          "poster_path": "media/movi_b_ablations/ep_029.jpg",
+          "size_mb": 3.23
+        },
+        {
+          "episode_index": 95,
+          "video_path": "media/movi_b_ablations/ep_095.webm",
+          "poster_path": "media/movi_b_ablations/ep_095.jpg",
+          "size_mb": 2.95
+        },
+        {
+          "episode_index": 82,
+          "video_path": "media/movi_b_ablations/ep_082.webm",
+          "poster_path": "media/movi_b_ablations/ep_082.jpg",
+          "size_mb": 2.39
+        },
+        {
+          "episode_index": 76,
+          "video_path": "media/movi_b_ablations/ep_076.webm",
+          "poster_path": "media/movi_b_ablations/ep_076.jpg",
+          "size_mb": 2.97
+        },
+        {
+          "episode_index": 79,
+          "video_path": "media/movi_b_ablations/ep_079.webm",
+          "poster_path": "media/movi_b_ablations/ep_079.jpg",
+          "size_mb": 2.79
+        },
+        {
+          "episode_index": 52,
+          "video_path": "media/movi_b_ablations/ep_052.webm",
+          "poster_path": "media/movi_b_ablations/ep_052.jpg",
+          "size_mb": 2.51
         }
       ],
       "full_reel": {

@@ -548,6 +548,37 @@ body {
   color: #bfdbfe;
 }
 
+.theater-reel-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0.75rem 1.25rem 0.95rem;
+  background: var(--surface-dark-2);
+  border-top: 1px solid #1e293b;
+}
+
+.reel-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.24);
+  color: #dbeafe;
+  border: 1px solid rgba(96, 165, 250, 0.55);
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+.reel-link:hover {
+  background: #2563eb;
+  border-color: #60a5fa;
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
 .video-stage {
   background: #020617;
   display: flex;

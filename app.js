@@ -118,26 +118,26 @@
     }
   }
 
-  function renderEpisodeMetaChips(containerEl, datasetKey, epIndex, groupMethods) {
+  function renderEpisodeMetaChips(containerEl, group, epIndex) {
     containerEl.innerHTML = '';
-    const ds = metricsData.datasets[datasetKey];
+    const ds = metricsData.datasets[group.dataset_key];
     const epStats = ds && ds.curated_episodes ? ds.curated_episodes[String(epIndex)] : null;
-    if (!epStats) return;
+    if (epStats) {
+      const objChip = document.createElement('span');
+      objChip.className = 'meta-chip';
+      objChip.textContent = `Episode ${epIndex} · ${epStats.num_objects} objects`;
+      containerEl.appendChild(objChip);
 
-    const objChip = document.createElement('span');
-    objChip.className = 'meta-chip';
-    objChip.textContent = `Episode ${epIndex} · ${epStats.num_objects} objects`;
-    containerEl.appendChild(objChip);
-
-    const highlightLabels = ['TrajSim', 'FIGNet*', 'SDFSim'];
-    for (const rawLabel of highlightLabels) {
-      const inGroup = groupMethods.some((m) => m.raw_label === rawLabel);
-      if (!inGroup || !epStats.methods[rawLabel]) continue;
-      const chip = document.createElement('span');
-      chip.className = rawLabel === 'TrajSim' ? 'meta-chip meta-chip-ours' : 'meta-chip';
-      const display = rawLabel === 'SDFSim' ? 'SDF-Sim' : rawLabel;
-      chip.textContent = `${display}: ${epStats.methods[rawLabel].final_trans_err.toFixed(2)}m`;
-      containerEl.appendChild(chip);
+      const highlightLabels = ['TrajSim', 'FIGNet*', 'SDFSim'];
+      for (const rawLabel of highlightLabels) {
+        const inGroup = group.methods.some((m) => m.raw_label === rawLabel);
+        if (!inGroup || !epStats.methods[rawLabel]) continue;
+        const chip = document.createElement('span');
+        chip.className = rawLabel === 'TrajSim' ? 'meta-chip meta-chip-ours' : 'meta-chip';
+        const display = rawLabel === 'SDFSim' ? 'SDF-Sim' : rawLabel;
+        chip.textContent = `${display}: ${epStats.methods[rawLabel].final_trans_err.toFixed(2)}m`;
+        containerEl.appendChild(chip);
+      }
     }
   }
 
@@ -148,6 +148,7 @@
     metaId,
     videoId,
     stripId,
+    reelBarId,
     initialGroup,
     autoplayInitial = false,
     onGroupChange = null,
@@ -158,6 +159,7 @@
     const metaEl = document.getElementById(metaId);
     const videoEl = document.getElementById(videoId);
     const stripEl = document.getElementById(stripId);
+    const reelBarEl = document.getElementById(reelBarId);
 
     let activeGroupName = initialGroup;
     let activeEpisodePos = 0;
@@ -168,7 +170,7 @@
       activeEpisodePos = Math.max(0, Math.min(pos, group.episodes.length - 1));
       const ep = group.episodes[activeEpisodePos];
       loadVideoInto(videoEl, ep, autoplay);
-      renderEpisodeMetaChips(metaEl, group.dataset_key, ep.episode_index, group.methods);
+      renderEpisodeMetaChips(metaEl, group, ep.episode_index);
 
       const thumbs = stripEl.querySelectorAll('.ep-thumb');
       thumbs.forEach((btn, idx) => btn.classList.toggle('active', idx === activeEpisodePos));
@@ -201,6 +203,18 @@
         btn.addEventListener('click', () => selectEpisode(idx, true));
         stripEl.appendChild(btn);
       });
+
+      reelBarEl.innerHTML = '';
+      if (group.full_reel) {
+        const link = document.createElement('a');
+        link.className = 'reel-link';
+        link.href = `reel.html?group=${encodeURIComponent(group.name)}`;
+        link.textContent = `Watch all ${group.full_reel.total_episodes} consecutively generated episodes →`;
+        reelBarEl.appendChild(link);
+        reelBarEl.hidden = false;
+      } else {
+        reelBarEl.hidden = true;
+      }
 
       selectEpisode(0, autoplay);
       if (onGroupChange) onGroupChange(group);
@@ -695,6 +709,7 @@
       metaId: 'main-episode-meta',
       videoId: 'main-video',
       stripId: 'main-episode-strip',
+      reelBarId: 'main-reel-bar',
       initialGroup: 'movi_c_main',
       autoplayInitial: true,
       onGroupChange: (group) => {
@@ -714,6 +729,7 @@
       metaId: 'anchor-episode-meta',
       videoId: 'anchor-video',
       stripId: 'anchor-episode-strip',
+      reelBarId: 'anchor-reel-bar',
       initialGroup: 'movi_c_anchors',
       onGroupChange: (group) => {
         renderMetricPair(group.dataset_key, 'timesteps', {
@@ -730,6 +746,7 @@
       metaId: 'stability-episode-meta',
       videoId: 'stability-video',
       stripId: 'stability-episode-strip',
+      reelBarId: 'stability-reel-bar',
       initialGroup: 'stability_stable',
     });
 
@@ -747,6 +764,7 @@
       metaId: 'ablation-episode-meta',
       videoId: 'ablation-video',
       stripId: 'ablation-episode-strip',
+      reelBarId: 'ablation-reel-bar',
       initialGroup: 'movi_c_ablations',
       onGroupChange: (group) => {
         renderMetricPair(group.dataset_key, 'ablations', {

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrajSim — Full Consecutive Episodes Reel</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232563eb'/><text x='16' y='22' text-anchor='middle' font-family='sans-serif' font-size='18' font-weight='bold' fill='white'>T</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">&larr; Back to TrajSim</a>
+      <nav class="nav-links" aria-label="Reel navigation">
+        <a href="reel.html?group=movi_c_main">MOVi-C Main</a>
+        <a href="reel.html?group=movi_b_main">MOVi-B Main</a>
+        <a href="reel.html?group=movi_c_anchors">MOVi-C Anchors</a>
+        <a href="reel.html?group=movi_b_anchors">MOVi-B Anchors</a>
+        <a href="reel.html?group=stability_stable">Stability</a>
+        <a href="reel.html?group=movi_c_ablations">MOVi-C Ablations</a>
+        <a href="reel.html?group=movi_b_ablations">MOVi-B Ablations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 id="reel-title">100 Consecutively Generated Episodes</h2>
+        <p class="section-subtitle" id="reel-subtitle"></p>
+      </div>
+
+      <div class="tab-bar" role="tablist" id="reel-part-tabs"></div>
+
+      <div class="theater-card">
+        <div class="theater-topbar">
+          <div>
+            <h3 class="theater-title" id="reel-part-title"></h3>
+            <p class="theater-desc">Unfiltered consecutive held-out test episodes with burned-in episode indices.</p>
+          </div>
+          <div class="theater-meta" id="reel-meta"></div>
+        </div>
+        <div class="video-stage video-stage-tall">
+          <video id="reel-video" muted playsinline controls preload="auto"></video>
+        </div>
+        <div class="player-controls">
+          <button class="ctrl-btn" id="reel-play" type="button">Play</button>
+          <input class="ctrl-scrub" id="reel-scrub" type="range" min="0" max="1000" value="0" aria-label="Seek timeline" />
+          <span class="ctrl-time" id="reel-time">0:00 / 0:00</span>
+          <div class="speed-group">
+            <button class="speed-btn" data-speed="0.5" type="button">0.5&times;</button>
+            <button class="speed-btn active" data-speed="1" type="button">1&times;</button>
+            <button class="speed-btn" data-speed="2" type="button">2&times;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="data/site_data.js"></script>
+  <script>
+    (function () {
+      'use strict';
+      const manifest = window.TRAJSIM_MANIFEST;
+      if (!manifest) return;
+
+      const params = new URLSearchParams(window.location.search);
+      const groupName = params.get('group') || manifest.hero_group;
+      const group = manifest.groups[groupName] || manifest.groups[manifest.hero_group];
+      if (!group || !group.full_reel) return;
+
+      const reel = group.full_reel;
+      const displayTitle = group.dataset_key === 'stability'
+        ? 'Stability (OOD) — All 100 Consecutively Generated Episodes'
+        : `${group.title} — ${reel.total_episodes} Consecutively Generated Episodes`;
+
+      document.title = `${displayTitle} | TrajSim`;
+      document.getElementById('reel-title').textContent = displayTitle;
+      document.getElementById('reel-subtitle').textContent = group.description;
+
+      const video = document.getElementById('reel-video');
+      const playBtn = document.getElementById('reel-play');
+      const scrub = document.getElementById('reel-scrub');
+      const timeLabel = document.getElementById('reel-time');
+      const partTabs = document.getElementById('reel-part-tabs');
+      const partTitle = document.getElementById('reel-part-title');
+      const metaEl = document.getElementById('reel-meta');
+      const speedBtns = document.querySelectorAll('.speed-btn');
+
+      let activePartIdx = 0;
+
+      function fmtTime(sec) {
+        if (!Number.isFinite(sec) || sec < 0) return '0:00';
+        const m = Math.floor(sec / 60);
+        const s = Math.floor(sec % 60);
+        return `${m}:${String(s).padStart(2, '0')}`;
+      }
+
+      function loadPart(idx, autoplay) {
+        activePartIdx = idx;
+        const part = reel.parts[idx];
+        const prevRate = video.playbackRate || 1;
+        video.src = part.video_path;
+        video.load();
+        video.playbackRate = prevRate;
+        partTitle.textContent = part.label;
+        metaEl.innerHTML = `<span class="meta-chip">${part.size_mb.toFixed(1)} MB</span>`;
+        partTabs.querySelectorAll('.tab-btn').forEach((b, i) => b.classList.toggle('active', i === idx));
+        if (autoplay) video.play().catch(() => {});
+      }
+
+      reel.parts.forEach((part, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'tab-btn' + (idx === 0 ? ' active' : '');
+        btn.textContent = part.label;
+        btn.addEventListener('click', () => loadPart(idx, true));
+        partTabs.appendChild(btn);
+      });
+      if (reel.parts.length <= 1) partTabs.hidden = true;
+
+      playBtn.addEventListener('click', () => {
+        if (video.paused) video.play().catch(() => {});
+        else video.pause();
+      });
+      video.addEventListener('play', () => { playBtn.textContent = 'Pause'; });
+      video.addEventListener('pause', () => { playBtn.textContent = 'Play'; });
+      video.addEventListener('timeupdate', () => {
+        const dur = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : 1;
+        scrub.value = String(Math.round((video.currentTime / dur) * 1000));
+        timeLabel.textContent = `${fmtTime(video.currentTime)} / ${fmtTime(dur)}`;
+      });
+      scrub.addEventListener('input', () => {
+        if (Number.isFinite(video.duration) && video.duration > 0) {
+          video.currentTime = (Number(scrub.value) / 1000) * video.duration;
+        }
+      });
+      speedBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          video.playbackRate = Number(btn.getAttribute('data-speed'));
+          speedBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        });
+      });
+      video.addEventListener('ended', () => {
+        if (activePartIdx + 1 < reel.parts.length) {
+          loadPart(activePartIdx + 1, true);
+        }
+      });
+
+      loadPart(0, true);
+    })();
+  </script>
+</body>
+</html>

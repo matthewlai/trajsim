@@ -78,7 +78,21 @@
           "poster_path": "media/movi_c_main/ep_088.jpg",
           "size_mb": 2.23
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "movi_c_main",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/movi_c_main_part1.webm",
+            "size_mb": 28.75
+          }
+        ]
+      }
     },
     "movi_b_main": {
       "name": "movi_b_main",
@@ -140,7 +154,21 @@
           "poster_path": "media/movi_b_main/ep_085.jpg",
           "size_mb": 2.73
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "movi_b_main",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/movi_b_main_part1.webm",
+            "size_mb": 29.1
+          }
+        ]
+      }
     },
     "movi_c_anchors": {
       "name": "movi_c_anchors",
@@ -200,7 +228,21 @@
           "poster_path": "media/movi_c_anchors/ep_071.jpg",
           "size_mb": 2.01
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "movi_c_anchors",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/movi_c_anchors_part1.webm",
+            "size_mb": 35.09
+          }
+        ]
+      }
     },
     "movi_b_anchors": {
       "name": "movi_b_anchors",
@@ -254,7 +296,21 @@
           "poster_path": "media/movi_b_anchors/ep_041.jpg",
           "size_mb": 1.8
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "movi_b_anchors",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/movi_b_anchors_part1.webm",
+            "size_mb": 33.85
+          }
+        ]
+      }
     },
     "stability_stable": {
       "name": "stability_stable",
@@ -304,7 +360,21 @@
           "poster_path": "media/stability_stable/ep_062.jpg",
           "size_mb": 2.6
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "stability",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/stability_part1.webm",
+            "size_mb": 26.5
+          }
+        ]
+      }
     },
     "stability_unstable": {
       "name": "stability_unstable",
@@ -354,7 +424,21 @@
           "poster_path": "media/stability_unstable/ep_073.jpg",
           "size_mb": 1.78
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "stability",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/stability_part1.webm",
+            "size_mb": 26.5
+          }
+        ]
+      }
     },
     "movi_c_ablations": {
       "name": "movi_c_ablations",
@@ -408,7 +492,21 @@
           "poster_path": "media/movi_c_ablations/ep_052.jpg",
           "size_mb": 3.0
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "movi_c_ablations",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/movi_c_ablations_part1.webm",
+            "size_mb": 36.26
+          }
+        ]
+      }
     },
     "movi_b_ablations": {
       "name": "movi_b_ablations",
@@ -462,7 +560,21 @@
           "poster_path": "media/movi_b_ablations/ep_066.jpg",
           "size_mb": 2.48
         }
-      ]
+      ],
+      "full_reel": {
+        "reel_name": "movi_b_ablations",
+        "total_episodes": 100,
+        "parts": [
+          {
+            "part_index": 1,
+            "start_episode": 0,
+            "end_episode": 99,
+            "label": "Episodes 000\u2013099",
+            "video_path": "media/reels/movi_b_ablations_part1.webm",
+            "size_mb": 34.85
+          }
+        ]
+      }
     }
   }
 }
